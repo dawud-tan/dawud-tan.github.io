@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://dawud-tan.github.io/">
 <meta property="og:locale" content="id_ID">
 <meta property="article:published_time" content="2026-10-11T06:54:00+07:00">
-<meta property="article:modified_time" content="2026-12-05T19:30:20+07:00">
+<meta property="article:modified_time" content="2026-12-05T20:05:22+07:00">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Agen Elektronik, Agen AI, dan Anomali Adya serta Pencegahannya">
 <meta name="twitter:description" content="Agen elektronik dan kewajibannya, agen AI, dan anomali Adya serta pencegahannya di PostgreSQL 18.">
@@ -131,7 +131,7 @@
       "mainEntity": {"@id": "https://dawud-tan.github.io/#article"},
       "hasPart": {"@id": "https://dawud-tan.github.io/#faq"},
       "datePublished": "2026-10-11T06:54:00+07:00",
-      "dateModified": "2026-12-05T19:30:20+07:00"
+      "dateModified": "2026-12-05T20:05:22+07:00"
     },
     {
       "@type": "TechArticle",
@@ -140,7 +140,7 @@
       "description": "Siapa agen elektronik menurut UETA, UU ITE, dan PP 71/2019; agen AI (model ditambah loop) dan ke mana datanya mengalir; serta anomali isolasi Adya dan cara mencegahnya di PostgreSQL 18.",
       "inLanguage": "id-ID",
       "datePublished": "2026-10-11T06:54:00+07:00",
-      "dateModified": "2026-12-05T19:30:20+07:00",
+      "dateModified": "2026-12-05T20:05:22+07:00",
       "author": {"@type": "Person", "name": "Claude Opus 5.5"},
       "publisher": {"@id": "https://dawud-tan.github.io/#publisher"},
       "mainEntityOfPage": {"@id": "https://dawud-tan.github.io/#webpage"},
@@ -198,68 +198,6 @@
         {"@type": "CreativeWork", "name": "Anthropic: OpenAI SDK compatibility", "url": "https://platform.claude.com/docs/en/api/openai-sdk"},
         {"@type": "CreativeWork", "name": "Jython: Python for the Java Platform", "url": "https://github.com/jython/jython"}
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://dawud-tan.github.io/#faq",
-      "inLanguage": "id-ID",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Apakah agen elektronik dalam UETA 1999 berarti agen AI?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Tidak. Komentar resmi UETA menyebut agen elektronik sebagai mesin yang terbatas pada fungsi alat dan bekerja di dalam batasan pemrogramannya. Agen yang bertindak otonom, bukan sekadar otomatis, baru diantisipasi sebagai kemungkinan di masa depan, dan penafsirannya diserahkan kepada pengadilan."}
-        },
-        {
-          "@type": "Question",
-          "name": "Apakah server web yang menerima pesanan termasuk agen elektronik?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Ya. Contoh dari perancang UETA sendiri adalah Bookseller.com, yang menerima dan mengonfirmasi pesanan lewat mesinnya. Aplikasi yang menahan kursi, menerima pembayaran, dan menerbitkan tiket tanpa ditinjau manusia adalah agen elektronik milik penjualnya, termasuk basis data di dalamnya, walaupun keputusan menerima atau menolak klaim kursi diambil oleh constraint di PostgreSQL."}
-        },
-        {
-          "@type": "Question",
-          "name": "Di Indonesia, siapa yang menanggung akibat hukum transaksi lewat agen elektronik?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Menurut UU ITE Pasal 21 ayat (2) huruf c, penyelenggara Agen Elektronik. Kerugian karena agen gagal beroperasi akibat tindakan pihak ketiga juga ditanggung penyelenggara (ayat 3), kerugian karena kelalaian pengguna jasa ditanggung pengguna (ayat 4), dan tanggung jawab penyelenggara tidak berlaku bila dapat dibuktikan keadaan memaksa, kesalahan, atau kelalaian pengguna (ayat 5)."}
-        },
-        {
-          "@type": "Question",
-          "name": "Fitur apa yang wajib disediakan penyelenggara agen elektronik?",
-          "acceptedAnswer": {"@type": "Answer", "text": "PP 71/2019 Pasal 37 ayat (3) menyebut fasilitas untuk melakukan koreksi, membatalkan perintah, memberikan konfirmasi atau rekonfirmasi, memilih meneruskan atau berhenti, melihat informasi tawaran, mengecek status berhasil atau gagalnya transaksi, dan membaca perjanjian sebelum bertransaksi, sesuai karakteristik agennya. Ayat (1) mewajibkan informasi seperti identitas penyelenggara, syarat perjanjian, jaminan privasi, dan nomor telepon pengaduan. Pelanggarannya dikenai sanksi administratif menurut Pasal 100."}
-        },
-        {
-          "@type": "Question",
-          "name": "Bolehkah agen AI langsung memesan atas nama pelanggan?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Sebaiknya tidak. UETA Pasal 10 ayat 2 membolehkan individu menghindari akibat kesalahannya bila agen elektronik pihak lain tidak memberi kesempatan untuk mencegah atau mengoreksinya, dan PP 71/2019 mewajibkan fitur koreksi dan konfirmasi. Biarkan agen mengusulkan, misalnya lewat peta kursi yang pilihannya sudah tercentang, dan biarkan pelanggan sendiri yang menekan tombol tahan dan bayar."}
-        },
-        {
-          "@type": "Question",
-          "name": "Apa itu anomali Adya?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Taksonomi anomali isolasi dari tesis Atul Adya di MIT (1999) dan makalah ICDE 2000 yang ia tulis bersama Barbara Liskov dan Patrick O'Neil. Setiap anomali didefinisikan sebagai siklus tertentu pada graf ketergantungan antartransaksi yang sudah di-commit, atau sebagai pembacaan data yang seharusnya tidak terlihat: G0 (siklus tulis), G1a, G1b, dan G1c (bacaan kotor), G-cursor (lost update), G-single (read skew), G2-item (write skew), dan G2 (phantom). Karena tidak bergantung pada penguncian, definisi itu cocok untuk basis data multiversi seperti PostgreSQL."}
-        },
-        {
-          "@type": "Question",
-          "name": "Mengapa tidak cukup mengecek apakah kursi masih kosong, lalu menyimpan?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Karena dua transaksi bersamaan sama-sama melihat kursi kosong dan sama-sama menyimpan. READ COMMITTED dan REPEATABLE READ membiarkannya; ini write skew. Constraint eksklusi menolak klaim kedua saat ditulis, pada tingkat isolasi apa pun, dengan SQLSTATE 23P01."}
-        },
-        {
-          "@type": "Question",
-          "name": "Tingkat isolasi PostgreSQL mana yang mencegah anomali apa?",
-          "acceptedAnswer": {"@type": "Answer", "text": "READ COMMITTED, bawaan PostgreSQL, mencegah G0, G1a, G1b, dan G1c. REPEATABLE READ, yang di PostgreSQL berupa snapshot isolation, menambahkan lost update dan read skew. Hanya SERIALIZABLE yang juga mencegah write skew dan phantom, dengan membatalkan salah satu transaksi lewat SQLSTATE 40001. READ UNCOMMITTED diterima tetapi berperilaku seperti READ COMMITTED."}
-        },
-        {
-          "@type": "Question",
-          "name": "Apa yang perlu diperhatikan saat naik ke PostgreSQL 18.7?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Movie-ticket memakai PostgreSQL 18.7 untuk pengembangan dan pengujian. Versi ini mencakup perbaikan SERIALIZABLE, GiST, dan btree_gist dari 18.6. Untuk basis data yang sudah ada, periksa catatan migrasi 18.7 untuk indeks yang perlu dibangun ulang, serta catatan 18.6 jika naik dari versi sebelum 18.6."}
-        },
-        {
-          "@type": "Question",
-          "name": "Apa bedanya WITHOUT OVERLAPS di PostgreSQL 18 dengan EXCLUDE?",
-          "acceptedAnswer": {"@type": "Answer", "text": "WITHOUT OVERLAPS adalah bentuk standar untuk kunci primer dan constraint unik atas rentang, dan ditegakkan sebagai exclusion constraint GiST. Cocok untuk data master seperti periode harga. Constraint unik tidak bisa diberi klausa WHERE, jadi untuk pemesanan yang hanya melarang tumpang tindih di antara baris yang masih aktif, EXCLUDE dengan WHERE tetap dibutuhkan."}
-        },
-        {
-          "@type": "Question",
-          "name": "Domain apa saja selain bioskop yang cocok memakai constraint eksklusi?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Semua yang berbentuk klaim eksklusif atas satu sumber daya untuk satu periode: hotel, ruang rapat, lapangan olahraga, jadwal dokter dan kamar operasi, kursi kereta per segmen, sewa kendaraan dan alat, dermaga, shift karyawan, periode harga dan tarif, polis asuransi, serta rentang VLAN atau frekuensi. Untuk kapasitas yang dapat dipertukarkan, seperti tiket tanpa nomor kursi, gunakan penghitungan dengan penguncian baris."}
-        }
-      ]
     }
   ]
 }
@@ -270,53 +208,42 @@
 
 <header>
   <p class="kicker">Catatan teknik dan hukum · <time datetime="2026-10-11">11 Oktober 2026</time> · diperbarui
-  <time datetime="2026-12-05T19:30:20+07:00">5 Desember 2026</time></p>
+  <time datetime="2026-12-05T20:05:22+07:00">5 Desember 2026</time></p>
   <h1>Agen Elektronik, Agen AI, dan Anomali Adya serta Pencegahannya</h1>
-  <p class="lead">Tiga hal menentukan apakah sebuah sistem pemesanan layak dipercaya: siapa "agen
-  elektronik" yang mengikat transaksi Anda dan apa yang wajib ia sediakan; apa itu agen AI, bagian mana darinya
-  yang boleh bertindak, dan ke mana data pelanggan mengalir; serta anomali konkurensi mana (anomali Adya) yang
-  bisa menjual satu kursi dua kali dan bagaimana aplikasi mencegahnya dengan PostgreSQL 18.
+  <p class="lead">Siapa yang menanggung akibatnya bila dua penonton memegang tiket untuk kursi yang sama?
   Contoh implementasinya merujuk ke <a href="https://github.com/dawud-tan/movie-ticket/tree/4692f84910232179118bb6eec3f5061fe549dfa5" rel="nofollow">movie-ticket, revisi
   <code>4692f84</code></a>, versi publik aplikasi web pemesanan kursi bioskop multi-penyewa.
   Aplikasi ini memakai Kotlin, Quarkus di JVM, JDBC, serta halaman Qute dengan htmx, dan menyediakan
-  API <code>/api/app</code>. Biayanya ada di halaman tersendiri.</p>
+  API <code>/api/app</code>.</p>
 </header>
 
 <section class="box tldr" id="ringkasan" aria-labelledby="ringkasan-judul">
   <h2 id="ringkasan-judul">Ringkasan</h2>
   <ul>
-    <li><strong>Agen elektronik bukan AI agentik.</strong> Dalam UETA 1999 ia adalah mesin penjual yang
-    menerima dan mengonfirmasi pesanan tanpa ditinjau manusia, seperti server web sebuah toko daring. UU ITE
-    Pasal 21 menaruh akibat hukum transaksinya pada penyelenggara, dan PP 71/2019 Pasal 37 merinci fitur yang
-    wajib ia sediakan: koreksi, pembatalan, dan konfirmasi.</li>
-    <li><strong>Agen AI adalah model ditambah loop, dan loop-lah yang bertindak.</strong> Biarkan agen
-    mengusulkan, biarkan pelanggan yang menekan tombol. Tempat model dijalankan menentukan apakah teks
-    pelanggan keluar dari Indonesia.</li>
-    <li><strong>READ COMMITTED, bawaan PostgreSQL, sudah mencegah G0 sampai G1c, tetapi tidak lost update,
-    read skew, write skew, dan phantom.</strong> "Cek dulu kursinya kosong, lalu simpan" adalah write skew.
-    Movie-ticket memakai constraint, kunci baris, UPDATE bersyarat, dan satu kueri untuk peta kursi.
-    SERIALIZABLE dibahas sebagai pilihan untuk aturan agregat lain.</li>
-    <li><strong>Lingkungan pengembangan dan uji movie-ticket memakai PostgreSQL 18.7.</strong>
-    Versi ini mencakup perbaikan SERIALIZABLE dan GiST dari 18.6. Untuk basis data yang sudah dipakai,
-    catatan rilis menjelaskan indeks mana yang perlu dibangun ulang saat naik versi.</li>
-    <li><strong>Biaya server on-premise dan cloud dibahas terpisah.</strong> Hitungannya bergantung pada
-    volume tiket, jumlah bioskop, dan siapa yang mengurus server, jadi ada di <a
-    href="/on-premise-vs-cloud.html">halaman titik impas</a>.</li>
+    <li>Di Indonesia, <a href="#!tanggung-jawab">UU ITE Pasal 21 mengatur tanggung jawab penyelenggara</a>.
+    Lihat juga <a href="#!fitur-wajib">fitur yang wajib tersedia di layar pemesanan</a>.</li>
+    <li><a href="#!loop-agen">Loop agen</a> menjalankan alat. Di movie-ticket, pelanggan
+    <a href="#!konfirmasi-pelanggan">mengonfirmasi sendiri pilihan kursinya</a>.
+    <a href="#!lokasi-inferensi">Lokasi inferensi</a> menentukan ke mana teks pelanggan dikirim.</li>
+    <li>Dua transaksi dapat <a href="#!pemesanan-ganda">sama-sama melihat kursi kosong</a>.
+    <a href="#!constraint-eksklusi">Constraint eksklusi</a> menolak klaim yang berbenturan saat ditulis.
+    Lihat <a href="#!isolasi-postgresql">tabel tingkat isolasi</a> dan
+    <a href="#!migrasi-postgresql">catatan migrasi PostgreSQL 18.7</a>.</li>
   </ul>
 </section>
 
 <section class="box" id="untuk-siapa" aria-labelledby="untuk-siapa-judul">
   <h2 id="untuk-siapa-judul">Halaman ini untuk siapa</h2>
-  <p>Halaman ini menjelaskan apa itu agen elektronik dan agen AI serta anomali Adya. Pembaca lain punya halaman
-  sendiri:</p>
   <ul>
     <li>Pembeli tiket: <a href="/pembeli-tiket.html">siapa yang bertanggung jawab, hak Anda, dan ke mana
     mengadu</a> bila pembelian tiket bioskop daring bermasalah.</li>
     <li>Pemilik bioskop: <a href="/pengelola-bioskop.html">sembilan hal yang perlu diperiksa</a> sebelum
     menandatangani perjanjian dengan operator sistem tiket.</li>
-    <li>Pemilik bioskop dan operator: <a href="/on-premise-vs-cloud.html">biaya server on-premise dan cloud,
-    dan titik impasnya</a>.</li>
-    <li>Pengembang dan operator: <a href="https://github.com/dawud-tan/movie-ticket/blob/4692f84910232179118bb6eec3f5061fe549dfa5/README.md" rel="nofollow">README
+    <li id="onprem-vs-serverless">Pemilik bioskop dan operator: <a href="/on-premise-vs-cloud.html">biaya
+    server on-premise dan cloud</a>, termasuk <a href="/on-premise-vs-cloud.html#tco">biaya 3 dan 5 tahun</a>
+    dan <a href="/on-premise-vs-cloud.html#impas">titik impas menurut volume tiket, jumlah bioskop, dan jam admin</a>.
+    Lihat juga <a href="/on-premise-vs-cloud.html#turun-ke-nol">mengapa biaya serverless tetap ada saat loket sepi</a>.</li>
+    <li id="!kode-sumber">Pengembang dan operator: <a href="https://github.com/dawud-tan/movie-ticket/blob/4692f84910232179118bb6eec3f5061fe549dfa5/README.md" rel="nofollow">README
     movie-ticket</a>, kode sumbernya (Apache-2.0).</li>
   </ul>
 </section>
@@ -338,9 +265,9 @@
 <section id="agen-elektronik">
 <h2>1. Agen elektronik: siapa "mesin" yang mengikat transaksi?</h2>
 
-<p><em>Uniform Electronic Transactions Act</em> (UETA) adalah model undang-undang transaksi
+<p id="!definisi-ueta"><em>Uniform Electronic Transactions Act</em> (UETA) adalah model undang-undang transaksi
 elektronik untuk negara-negara bagian Amerika Serikat. Naskahnya disetujui National Conference of
-Commissioners on Uniform State Laws dalam konferensi tahunan di <a hrer="https://www.hyatt.com/hyatt-regency/en-US/denve-hyatt-regency-denver-tech-center" rel="nofollow">Hyatt Regency</a>, jalan Tufts timur No. 7800, Denver Tech Center, Greenwood Village, Denver, Colorado, 80237, 29 Juli 1999. Pasal 2 angka 6 mendefinisikan:</p>
+Commissioners on Uniform State Laws dalam konferensi tahunan di <a href="https://www.hyatt.com/hyatt-regency/en-US/denve-hyatt-regency-denver-tech-center" rel="nofollow">Hyatt Regency</a>, jalan Tufts timur No. 7800, Denver Tech Center, Greenwood Village, Denver, Colorado, 80237, 29 Juli 1999. Pasal 2 angka 6 mendefinisikan:</p>
 
 <blockquote lang="en"><p>"Electronic agent" means a computer program or an electronic or other
 automated means used independently to initiate an action or respond to electronic records or
@@ -349,7 +276,7 @@ performances in whole or in part, without review or action by an individual.</p>
 digunakan secara mandiri untuk memulai suatu tindakan atau menanggapi rekaman atau pelaksanaan
 elektronik, seluruhnya atau sebagian, tanpa ditinjau atau dikerjakan oleh seorang individu.</p>
 
-<h3>Mesin penjual, bukan AI agentik</h3>
+<h3 id="!mesin-ueta">Mesin penjual, bukan AI agentik</h3>
 <p>Komentar resmi UETA menegaskan bahwa definisi itu menetapkan agen elektronik sebagai mesin, dan
 bahwa istilah itu "terbatas pada fungsi alat". Undang-undang ini berangkat dari paradigma bahwa agen
 elektronik hanya mampu bekerja di dalam batasan teknis pemrogramannya yang sudah ditetapkan. Agen
@@ -366,7 +293,7 @@ pengadilan dapat menafsirkan definisi agen elektronik sesuai perkembangan terseb
 kepada komite perancang UETA, bertanggal 16 Februari 1999, memisahkan agen sederhana berbasis
 aturan dari agen yang mampu memutuskan secara otonom, dan memperlakukan yang kedua sebagai
 penerapan masa depan.</p>
-<p>Yang dimaksud para perancang adalah toko daring. Menurut komentar resmi, bila seseorang memesan buku
+<p id="!toko-daring">Yang dimaksud para perancang adalah toko daring. Menurut komentar resmi, bila seseorang memesan buku
 dari Bookseller.com melalui situsnya, transaksi itu adalah transaksi otomatis "karena Bookseller
 menerima dan mengonfirmasi pesanan itu lewat mesinnya". Contoh keduanya adalah dua perusahaan yang saling
 mengirim dan mengonfirmasi pesanan lewat <em>Electronic Data Interchange</em> (EDI). Dalam istilah hari
@@ -375,19 +302,19 @@ adalah agen elektronik milik penjualnya.</p>
 <p>Definisinya fungsional, bukan arsitektural: "program komputer atau sarana otomatis lain". UETA tidak
 memecah sistem menjadi lapisan web, aplikasi, dan basis data; yang dinilai adalah keseluruhan mesin yang
 dipakai satu pihak. Di sistem pemesanan yang dirancang dengan benar, keputusan "terima atau tolak" justru
-diambil di dalam PostgreSQL, oleh <em>exclusion constraint</em> yang dibahas di bagian 4, dan secara hukum
+diambil di dalam PostgreSQL, oleh <a href="#!constraint-eksklusi"><em>exclusion constraint</em></a>, dan secara hukum
 itu tetap bagian dari "mesin Bookseller". Tanggung jawabnya jatuh pada pemakai alat: menurut komentar
 resmi, pemakai sebuah alat bertanggung jawab atas hasil yang diperoleh dari penggunaan alat itu, karena
 alat tidak punya kehendak sendiri.</p>
 
-<h3>Padanannya di Indonesia: UU ITE dan PP 71/2019</h3>
+<h3 id="!hukum-indonesia">Padanannya di Indonesia: UU ITE dan PP 71/2019</h3>
 <p>Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik memakai istilah yang sama,
 dan peraturan pelaksananya, PP Nomor 71 Tahun 2019, merinci kewajiban penyelenggaranya:</p>
 <ul>
   <li><strong>UU ITE Pasal 1 angka 8</strong>: "Agen Elektronik adalah perangkat dari suatu Sistem
   Elektronik yang dibuat untuk melakukan suatu tindakan terhadap suatu Informasi Elektronik tertentu
   secara otomatis yang diselenggarakan oleh Orang." PP 71/2019 Pasal 1 angka 3 mengulang definisi itu.</li>
-  <li><strong>UU ITE Pasal 21</strong>: transaksi dapat dilakukan sendiri, melalui pihak yang dikuasakan,
+  <li id="!tanggung-jawab"><strong>UU ITE Pasal 21</strong>: transaksi dapat dilakukan sendiri, melalui pihak yang dikuasakan,
   atau melalui Agen Elektronik (ayat 1). Bila melalui Agen Elektronik, segala akibat hukumnya menjadi
   tanggung jawab penyelenggara Agen Elektronik (ayat 2 huruf c). Kerugian karena agen gagal beroperasi
   akibat tindakan pihak ketiga terhadap sistem tetap ditanggung penyelenggara (ayat 3); kerugian karena
@@ -398,11 +325,11 @@ dan peraturan pelaksananya, PP Nomor 71 Tahun 2019, merinci kewajiban penyelengg
   <li><strong>PP 71/2019 Pasal 36</strong>: Agen Elektronik adalah bagian dari Sistem Elektronik, dan
   kewajiban Penyelenggara Sistem Elektronik berlaku <em>mutatis mutandis</em> bagi penyelenggara Agen
   Elektronik.</li>
-  <li><strong>PP 71/2019 Pasal 37</strong>: penyelenggara wajib menyampaikan informasi untuk melindungi
+  <li id="!kewajiban-penyelenggara"><strong>PP 71/2019 Pasal 37</strong>: penyelenggara wajib menyampaikan informasi untuk melindungi
   hak pengguna, paling sedikit identitas penyelenggara, objek yang ditransaksikan, kelayakan atau keamanan
   agen, tata cara penggunaan, syarat perjanjian, prosedur mencapai kesepakatan, jaminan privasi atau
   pelindungan data pribadi, dan nomor telepon pusat pengaduan (ayat 1). Ia juga wajib menyediakan fitur
-  pelindung hak pengguna sesuai karakteristik agennya (ayat 2 dan 3, tabel di bawah). Ayat 4 mengulang
+  pelindung hak pengguna sesuai karakteristik agennya (ayat 2 dan 3, <a href="#!fitur-wajib">tabel fitur</a>). Ayat 4 mengulang
   Pasal 22 UU ITE.</li>
   <li><strong>PP 71/2019 Pasal 38</strong>: agen yang diselenggarakan untuk lebih dari satu Penyelenggara
   Sistem Elektronik wajib memperlakukan mereka sama (ayat 3), dan penyelenggaranya dianggap Penyelenggara
@@ -418,7 +345,7 @@ administratif menurut Pasal 100: teguran tertulis, denda administratif, penghent
 akses, atau dikeluarkan dari daftar. Fitur di ayat (3) Pasal 37 terdengar abstrak sampai dipetakan ke
 sebuah layar pemesanan:</p>
 
-<div class="table-wrap">
+<div id="!fitur-wajib" class="table-wrap">
 <table>
   <caption>Fitur wajib menurut PP 71/2019 Pasal 37 ayat (3), dan wujud wajarnya di sistem pemesanan kursi</caption>
   <thead><tr><th scope="col">Fasilitas untuk</th><th scope="col">Wujud di sistem pemesanan kursi</th></tr></thead>
@@ -433,23 +360,20 @@ sebuah layar pemesanan:</p>
   </tbody>
 </table>
 </div>
-<p>Status "ditahan" memberi pelanggan waktu untuk meninjau pilihan dan melepas kursi sebelum membayar.
-Alur ini memberi bentuk pada fasilitas koreksi yang dibahas di UU ITE Pasal 22, PP 71/2019 Pasal 37,
-dan UETA (bagian 2).</p>
+<p>Untuk penerapan fasilitas koreksi pada usulan agen AI, lihat <a href="#!konfirmasi-pelanggan">langkah konfirmasi pelanggan</a>.</p>
 
 <h3>Kegagalan agen adalah tanggungan penyelenggaranya</h3>
 <p>Pasal 21 punya dua akibat praktis bagi engineer. Pertama, bila dua penonton datang membawa tiket untuk
 kursi yang sama karena balapan di kode Anda, itu agen elektronik yang gagal beroperasi, bukan karena
 tindakan pihak ketiga dan bukan karena kelalaian pengguna. Menurut bunyi pasalnya, akibat hukum itu jatuh
-pada penyelenggara. Anomali konkurensi di bagian 3 karena itu juga soal hukum, bukan hanya soal
-teknik.</p>
+pada penyelenggara. <a href="#!pemesanan-ganda">Contoh dua transaksi untuk kursi F7</a>.</p>
 <p>Kedua, membuktikan pengecualian di ayat 5 membutuhkan jejak siapa melakukan apa dan kapan, dan UU ITE
 Pasal 6 menganggap dokumen elektronik sah sepanjang ia dapat diakses, ditampilkan, dijamin keutuhannya, dan
 dapat dipertanggungjawabkan. Platform ini mencatat setiap perubahan pemesanan di log audit dengan jenis
 pelaku <code>customer</code>, <code>tenant_staff</code>, <code>system</code>, atau
 <code>agen_elektronik</code>, yang terakhir untuk pelunasan otomatis dari gerbang pembayaran, sehingga
-keputusan mesin dapat dibedakan dari keputusan manusia. Keutuhannya dijaga dengan rantai hash per
-penyewa, dan bagian 4 menceritakan bagaimana sebuah anomali konkurensi diam-diam mematahkan rantai itu.</p>
+keputusan mesin dapat dibedakan dari keputusan manusia. <a href="#!rantai-audit">Rantai hash per penyewa</a>
+menjaga keutuhan catatan itu.</p>
 <p class="note">Kutipan UU ITE berasal dari naskah UU 11/2008, yang telah diubah oleh UU 19/2016 dan
 UU 1/2024; rujuklah naskah konsolidasinya, dan konsultan hukum, sebelum mengandalkannya. Halaman ini bukan
 nasihat hukum.</p>
@@ -457,13 +381,9 @@ nasihat hukum.</p>
 
 <section id="agen-ai">
 <h2>2. Agen AI: model, loop, dan ke mana data mengalir</h2>
-<p>Agen berbasis model bahasa besar memenuhi bunyi definisi UETA, karena ia program komputer yang
-bertindak tanpa ditinjau. Namun ia tetap diperlakukan sebagai alat pihak yang memakainya, dan di Indonesia
-penyelenggaranya yang menanggung akibatnya. Pertanyaan teknisnya: bagian mana yang sebenarnya
-bertindak?</p>
 
-<h3>Yang memenuhi definisi: loop-nya</h3>
-<p>Karena definisinya fungsional, yang dinilai adalah program yang bertindak. Model bahasa besar hanya
+<h3 id="!loop-agen">Yang memenuhi definisi: loop-nya</h3>
+<p>Menurut <a href="#!mesin-ueta">definisi fungsional UETA</a>, yang dinilai adalah program yang bertindak. Model bahasa besar hanya
 mengubah masukan menjadi teks atau permintaan memanggil alat; dokumentasi Llama 3.1 sendiri menegaskan
 bahwa model tidak mengeksekusi pemanggilan alat dan memerlukan kerangka kerja lain untuk itu. Yang memulai
 tindakan atau menanggapi rekaman elektronik tanpa ditinjau individu adalah <strong>loop agen</strong>: kode
@@ -471,11 +391,9 @@ yang memanggil model, menjalankan alat yang diminta (mencari jadwal, mengusulkan
 hasilnya ke model sampai selesai. Loop itulah yang memenuhi bunyi Pasal 2 angka 6, dan loop itu pula
 "mesin" milik penyelenggara. Modellah yang memberinya kemampuan memilih tindakan sendiri, yaitu otonom dan
 bukan sekadar otomatis seperti yang dibayangkan komentar resmi. Loop tanpa model, seperti server pemesanan
-biasa, tetap agen elektronik tetapi bukan agen AI. Model tanpa loop tidak bertindak sendiri. Jadi agen AI
-yang otonom membutuhkan keduanya, tanggung jawab hukumnya tetap pada pemakai alat, dan langkah tinjau
-manusia dipasang di loop, bukan di model.</p>
+biasa, tetap agen elektronik. Langkah tinjau manusia dipasang di loop.</p>
 
-<h3>Biarkan agen mengusulkan, biarkan manusia yang menekan tombol</h3>
+<h3 id="!konfirmasi-pelanggan">Biarkan agen mengusulkan, biarkan manusia yang menekan tombol</h3>
 <p>Begitu agennya otonom, dua pasal UETA menjadi relevan:</p>
 <ul>
   <li><strong>Pasal 14 ayat 2</strong>: perjanjian dapat terbentuk dari interaksi antara agen elektronik
@@ -486,35 +404,29 @@ manusia dipasang di loop, bukan di model.</p>
   atau mengoreksi kesalahan", asalkan ia segera memberi tahu, mengembalikan apa yang diterimanya, dan belum
   menikmati manfaatnya. Pasal 10 ayat 4 melarang aturan ini disimpangi lewat perjanjian.</li>
 </ul>
-<p>PP 71/2019 Pasal 37 ayat (3) sampai ke tempat yang sama: koreksi, pembatalan, dan konfirmasi adalah
-fitur yang wajib tersedia sebelum transaksi mengikat.</p>
-<p class="rule">Pelajaran desainnya sederhana: <strong>biarkan agen mengusulkan, biarkan manusia yang
-menekan tombol.</strong> Agen AI boleh mencarikan film, jadwal, dan kursi. Peta kursi dengan pilihan agen
-sudah tercentang, ditambah tombol yang ditekan sendiri oleh pelanggan, adalah "kesempatan untuk mencegah
-atau mengoreksi kesalahan" itu. Agen yang langsung memesan karena pelanggan mengetik "ya" tidak
-memberikannya.</p>
-<p>Asisten pemesanan <code>/chat</code> di movie-ticket aktif setelah kunci API model dikonfigurasi.
+<p>Di Indonesia, lihat <a href="#!fitur-wajib">fasilitas koreksi dan konfirmasi menurut PP 71/2019</a>.</p>
+<p class="rule">Pada peta kursi, pelanggan bisa mengubah pilihan agen sebelum menekan tombol tahan.
+Bila agen langsung memesan begitu pelanggan mengetik "ya", kesempatan mengoreksi pilihan itu hilang.</p>
+<p id="!alat-asisten">Asisten pemesanan <code>/chat</code> di movie-ticket aktif setelah kunci API model dikonfigurasi.
 Ia punya <a href="https://github.com/dawud-tan/movie-ticket/blob/4692f84910232179118bb6eec3f5061fe549dfa5/src/main/java/com/protek/booking/agent/AssistantTools.kt" rel="nofollow">enam alat</a>, lima untuk membaca kota,
-bioskop, film, jadwal, dan kursi kosong, serta satu untuk mencatat usulan kursi. Bila ada usulan, jawabannya
-menyertakan tautan ke peta kursi dengan kursi usulan sudah tercentang. Pelanggan tetap menahan kursi,
-mengisi pernyataan usia jika diminta, dan membayar melalui alur pemesanan biasa.</p>
+bioskop, film, jadwal, dan kursi kosong, serta satu untuk mencatat usulan kursi. Jawabannya menautkan
+peta kursi dengan usulan sudah tercentang. Dari sana pelanggan mengikuti alur pemesanan biasa sampai membayar.</p>
 <ul>
   <li><strong>Centang pernyataan usia adalah bukti.</strong> Untuk film berbatas usia, pelanggan mencentang
   sebuah pernyataan, dan hash teks pernyataan itu disimpan bersama persetujuannya. Model yang bertanya
   "umurnya sudah 17?" lalu mengirim centang itu karena pelanggan mengetik "ya" menulis bukti palsu.</li>
-  <li><strong>Jalurnya sama dengan klik biasa.</strong> Penahanan tetap melewati <code>SELECT … FOR
-  UPDATE</code> dan constraint eksklusi yang sama (bagian 4), jadi kursi yang keburu diambil orang lain
-  kembali sebagai pesan di peta kursi, bukan sebagai pemesanan ganda.</li>
+  <li><strong>Jalurnya sama dengan klik biasa.</strong> Penahanan melewati <a href="#!kunci-baris">kunci baris</a>
+  dan <a href="#!constraint-eksklusi">constraint eksklusi</a>. Jika kursi baru diambil orang lain, pelanggan
+  mendapat pesan di peta kursi.</li>
   <li><strong>Akses asisten dibatasi.</strong> Judul dan sinopsis film yang diisi penyewa bisa memengaruhi
-  jawaban model. Alatnya hanya dapat membaca katalog dan mengusulkan kursi. Pelanggan meninjau usulan di
-  peta kursi sebelum menahan.</li>
+  jawaban model. <a href="#!alat-asisten">Alat yang tersedia di /chat</a> membatasi tindakan yang dapat dipicu oleh teks itu.</li>
   <li><strong>Biaya dan identitas dijaga.</strong> Asisten hanya tersedia setelah pengguna masuk. Batas
   bawaannya 30 pesan per akun per hari per instans aplikasi. Host model menerima teks pelanggan, waktu,
   bahasa halaman, serta riwayat percakapan dan hasil alat dalam batas konteks. Aplikasi tidak menambahkan
-  nama atau alamat email akun ke pesan untuk model. Pelanggan tetap bisa mengetik data pribadi sendiri.</li>
+  nama atau alamat email akun ke pesan untuk model.</li>
 </ul>
 
-<h3>Ke mana teks pelanggan mengalir</h3>
+<h3 id="!lokasi-inferensi">Ke mana teks pelanggan mengalir</h3>
 <p>Yang diketik pelanggan tetap bisa memuat data pribadi, jadi tempat model dijalankan adalah soal hukum.
 UU 27/2022 tentang Pelindungan Data Pribadi Pasal 56 membolehkan transfer data pribadi ke luar wilayah hukum
 Indonesia ke negara dengan pelindungan yang setara atau lebih tinggi; bila tidak, dengan pelindungan yang
@@ -533,7 +445,7 @@ pemrosesan regional hanya di Amerika Serikat, Eropa, dan Uni Emirat Arab; Singap
 penyimpanan, dan Indonesia tidak tercantum. Yang punya jalur dalam negeri adalah model berbobot terbuka,
 dan tabel berikut sekadar contoh, bukan rekomendasi:</p>
 
-<p><strong>Cara membaca label struktur matriks.</strong> Setiap label menyebut fungsi skor dan struktur
+<p id="!label-matriks"><strong>Cara membaca label struktur matriks.</strong> Setiap label menyebut fungsi skor dan struktur
 mask pada lapisan token-mixing sebuah model. <em>softmax × dense kausal</em> berarti attention penuh atas
 semua token sebelumnya. <em>softmax × sparse</em> berarti hanya sebagian token yang dibaca: jendela geser
 tetap (<em>pita</em>) atau <em>top-k</em> yang dipilih per kueri. <em>semiseparable</em> berarti pencampuran
@@ -555,7 +467,7 @@ bukan mutu atau biaya model; diperiksa 26 November 2026.</p>
         <td>Awalan <code>global.</code> atau <code>apac.</code> mengizinkan Bedrock memproses di region lain.
         Jangan menyalin contoh <code>global.amazon.nova-2-lite-v1:0</code> di dokumentasi ekstensi: Nova 2 Lite
         dari Jakarta memang hanya tersedia lewat profil global.</td></tr>
-    <tr><td>Amazon Bedrock Jakarta, model berbobot terbuka</td>
+    <tr id="!model-bedrock"><td>Amazon Bedrock Jakarta, model berbobot terbuka</td>
         <td>16 model In-Region menurut <a rel="nofollow" href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html">tabel
         region Bedrock</a>: <a rel="nofollow" href="https://qwen.readthedocs.io/en/latest/framework/function_call.html">Qwen3</a> 32B
         dan 235B A22B 2507, Qwen3 Coder 30B dan 480B <span class="matrix-tag">(semuanya softmax × dense kausal)</span>,
@@ -585,8 +497,7 @@ bukan mutu atau biaya model; diperiksa 26 November 2026.</p>
         (Lintasarta Cloudeka): <code>sahabat-ai-v2-70b-it</code>, <code>gpt-oss-120b</code>,
         <code>gpt-oss-20b</code>, <code>qwen3-30b-a3b-instruct-2507</code>, <code>nemotron-3-nano-30b-a3b</code>.
         <a rel="nofollow" href="https://www.biznetgio.com/blog/press-release-ai-services/">NEO Inference</a>
-        (Biznet Gio): GPT-oss-120B <span class="matrix-tag">(berselang-seling: softmax × sparse pita 128 token / softmax × dense kausal)</span>
-        dan Qwen3-Coder-480B <span class="matrix-tag">(softmax × dense kausal)</span></td>
+        (Biznet Gio): <a href="#!model-bedrock">gpt-oss-120b dan Qwen3-Coder-480B</a></td>
         <td>Ekstensi OpenAI dengan <code>base-url</code> penyedianya</td>
         <td><a rel="nofollow" href="https://www.cloudeka.id/products/deka-llm/">Deka LLM</a> dan NEO Inference
         sama-sama menyatakan data tetap di Indonesia. Halaman yang diperiksa tidak menyebut pemanggilan alat,
@@ -600,7 +511,7 @@ bukan mutu atau biaya model; diperiksa 26 November 2026.</p>
         (mode dev Quarkus menyalakan kontainer Ollama sendiri), atau server kompatibel-OpenAI seperti vLLM
         dengan ekstensi OpenAI</td>
         <td>Satu-satunya jalur yang ditemukan untuk Llama 3.1: di Bedrock ia hanya tersedia lewat profil
-        <code>us.</code>, yang memprosesnya di Amerika Serikat. Model kecil di CPU tidak cukup (di bawah). Hindari model <em>cloud</em> Ollama (tag
+        <code>us.</code>, yang memprosesnya di Amerika Serikat. Lihat <a href="#!uji-alat">uji model kecil di CPU</a>. Hindari model <em>cloud</em> Ollama (tag
         seperti <code>gemma4:cloud</code>), yang dijalankan di server <code>ollama.com</code>, bukan di server
         Anda.</td></tr>
   </tbody>
@@ -615,21 +526,21 @@ menyimpan data di Tiongkok, <a rel="nofollow" href="https://docs.z.ai/legal-agre
 Singapura, <a rel="nofollow" href="https://platform.minimax.io/protocol/privacy-policy">MiniMax</a> di pusat
 data Amerika Serikat, dan <a rel="nofollow"
 href="https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data">Mistral</a>
-(Devstral 2 <span class="matrix-tag">(softmax × dense kausal)</span>) di Uni Eropa atau Amerika Serikat. <a rel="nofollow"
+(Devstral 2) di Uni Eropa atau Amerika Serikat. <a rel="nofollow"
 href="https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf">API
 NVIDIA</a> (Nemotron) hanya untuk uji coba, bukan produksi, dan tidak menyebut lokasinya. <a rel="nofollow"
 href="https://developers.openai.com/api/docs/models/gpt-oss-120b">OpenAI</a> mencantumkan GPT-OSS di API-nya,
 tetapi dengan batas laju nol di setiap tingkat.</p>
 
-<h3>Yang kami ukur: memanggil alat belum tentu merangkai alat</h3>
-<p>Asisten itu kami uji sendiri, dengan alat uji internal yang tidak ikut dipublikasikan bersama kode
-sumbernya: loop Quarkus LangChain4j dengan enam alat tadi, pada 40 permintaan
+<h3 id="!uji-alat">Yang kami ukur: memanggil alat belum tentu merangkai alat</h3>
+<p>Kami menguji asisten itu dengan alat uji internal yang tidak ikut dipublikasikan bersama kode
+sumbernya: loop Quarkus LangChain4j dengan <a href="#!alat-asisten">enam alat asisten</a>, pada 40 permintaan
 pemesanan berbahasa Indonesia baku. Sebuah kasus lulus bila model memanggil semua alat yang diperlukan dan, pada 19
 kasus yang meminta kursi, mengusulkan kursi yang benar. Kesalahan <em>kritis</em> adalah mengusulkan kursi
 yang sudah terjual atau tidak ada. Batas lulus yang ditetapkan pemilik proyek: minimal 36 dari 40, tanpa
 kesalahan kritis, dan 5% balasan paling lambat di bawah sekitar 30 detik. Hasilnya, satu kali jalan per
 kasus, 16–17 Oktober 2026:</p>
-<div class="table-wrap">
+<div id="!hasil-uji" class="table-wrap">
 <table>
   <caption>Uji pemanggilan alat berbahasa Indonesia pada loop Quarkus LangChain4j</caption>
   <thead><tr><th scope="col">Model</th><th scope="col">Host</th><th scope="col">Lulus</th>
@@ -638,8 +549,7 @@ kasus, 16–17 Oktober 2026:</p>
     <tr><td>Qwen3 1.7B, 4B, dan 8B
         <span class="matrix-tag">(semuanya softmax × dense kausal)</span></td><td>Ollama, CPU tanpa GPU</td><td class="num">2–6 dari 40</td>
         <td class="num">0 dari 19</td><td class="num">8B: 16 / 83 detik</td></tr>
-    <tr><td>gpt-oss-120b
-        <span class="matrix-tag">(berselang-seling: softmax × sparse pita 128 token / softmax × dense kausal)</span></td><td>Groq, tingkat gratis, luar negeri</td><td class="num">21 dari 40</td>
+    <tr><td><a href="#!model-bedrock">gpt-oss-120b</a></td><td>Groq, tingkat gratis, luar negeri</td><td class="num">21 dari 40</td>
         <td class="num">9 dari 19</td><td class="num">4,4 / 15,5 detik</td></tr>
     <tr><td>Qwen3.8 27B
         <span class="matrix-tag">(3 : 1 — koreksi-delta × semiseparable (Gated DeltaNet) : softmax × dense kausal)</span></td><td>Groq, tingkat gratis, luar negeri</td><td class="num">36 dari 40</td>
@@ -648,9 +558,8 @@ kasus, 16–17 Oktober 2026:</p>
 </table>
 </div>
 <ul>
-  <li><strong>Model kecil di CPU tidak cukup.</strong> Qwen3 1.7B, 4B, dan 8B
-  <span class="matrix-tag">(semuanya softmax × dense kausal)</span> gagal dengan pola yang sama,
-  termasuk dengan prompt yang menambahkan aturan merangkai alat: memanggil satu alat lalu berhenti,
+  <li><strong>Model kecil di CPU tidak cukup.</strong> Ketiga Qwen3 dalam <a href="#!hasil-uji">tabel hasil uji</a>
+  gagal dengan pola yang sama, termasuk dengan prompt yang menambahkan aturan merangkai alat: memanggil satu alat lalu berhenti,
   menanyakan kepada pelanggan hal yang bisa dicari lewat alat, atau mengarang ID. Klaim "mendukung
   pemanggilan alat" di dokumentasi berarti model bisa memanggil alat, bukan bisa merangkainya.</li>
   <li><strong>Varian dan cara penyajian ikut menentukan.</strong> Tag Ollama <code>qwen3:4b</code> adalah
@@ -659,19 +568,14 @@ kasus, 16–17 Oktober 2026:</p>
   <span class="matrix-tag">(5 : 1 — softmax × sparse pita 512 token : softmax × dense kausal)</span> dengan mode berpikir mati
   dan lebih dari satu alat menjawab hasil alat dengan pesan kosong, dan itu terjadi di Ollama sendiri,
   bukan di ekstensi Quarkus.</li>
-  <li><strong>Ukuran bukan urutan.</strong> gpt-oss-120b
-  <span class="matrix-tag">(berselang-seling: softmax × sparse pita 128 token / softmax × dense kausal)</span>,
-  yang parameter totalnya lebih dari empat kali lipat Qwen3.8 27B
-  <span class="matrix-tag">(3 : 1 — koreksi-delta × semiseparable (Gated DeltaNet) : softmax × dense kausal)</span>,
-  lulus 21 dari 40 dan dua kali mengirim pemanggilan alat yang cacat.</li>
-  <li><strong>Sisa kegagalan adalah kesalahan model, bukan penilai.</strong> Empat kasus yang gagal pada
-  Qwen3.8 27B <span class="matrix-tag">(3 : 1 — koreksi-delta × semiseparable (Gated DeltaNet) : softmax × dense kausal)</span>
-  dibaca transkripnya satu per satu. Tiga membaca nama bioskop sebagai nama kota, tidak
+  <li><strong>Ukuran bukan urutan.</strong> gpt-oss-120b memiliki lebih dari empat kali jumlah parameter
+  Qwen3.8 27B. Dalam <a href="#!hasil-uji">pengujian yang sama</a>, gpt-oss dua kali mengirim pemanggilan alat yang cacat.</li>
+  <li><strong>Sisa kegagalan adalah kesalahan model, bukan penilai.</strong> Transkrip keempat kasus Qwen3.8 27B
+  yang gagal dibaca satu per satu. Tiga membaca nama bioskop sebagai nama kota, tidak
   menemukan apa-apa, lalu bertanya kepada pelanggan alih-alih mencoba kota tempat bioskop itu berada; satu menyebut empat kursi
   "berjejer" padahal tidak. Tidak satu pun balasannya menyebut kursi sudah dipesan atau dibayar.</li>
   <li><strong>Tingkat gratis hanya untuk demo.</strong> Dengan jeda antrean tingkat gratis, median dan p95
-  Qwen3.8 27B <span class="matrix-tag">(3 : 1 — koreksi-delta × semiseparable (Gated DeltaNet) : softmax × dense kausal)</span>
-  menjadi 77 dan 147 detik, karena satu usulan kursi mengirim sekitar 16 ribu token terhadap
+  Qwen3.8 27B menjadi 77 dan 147 detik, karena satu usulan kursi mengirim sekitar 16 ribu token terhadap
   batas 7 ribu token per menit.</li>
   <li><strong>Uji ini memakai host di luar Indonesia.</strong> Pengujian di Groq memakai data sintetis
   dan model berbobot terbuka. Pada pemeriksaan Oktober 2026, Qwen3.8 27B belum ditemukan di Bedrock Jakarta,
@@ -680,7 +584,7 @@ kasus, 16–17 Oktober 2026:</p>
   ditampilkan di pemberitahuan privasi <code>/chat</code>. <a href="https://github.com/dawud-tan/movie-ticket/blob/4692f84910232179118bb6eec3f5061fe549dfa5/src/main/resources/application.properties" rel="nofollow">Konfigurasi asisten</a>.</li>
 </ul>
 
-<h3>Memilih loop</h3>
+<h3 id="!memilih-loop">Memilih loop</h3>
 <p><a rel="nofollow" href="https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html">Quarkus
 LangChain4j</a> berjalan di proses JVM yang sama dengan servernya, Java atau Kotlin, jadi tanpa Jython dan
 tanpa layanan Python terpisah. Ia punya ekstensi untuk Amazon Bedrock, Anthropic, Gemini, OpenAI (dan API
@@ -747,7 +651,7 @@ yang kompatibel-OpenAI tidak dihitung, karena belum terverifikasi di dokumentasi
 <section id="anomali">
 <h2>3. Anomali Adya: apa saja, dan mana yang lolos di PostgreSQL</h2>
 
-<h3>Contoh termahal: pemesanan ganda</h3>
+<h3 id="!pemesanan-ganda">Contoh termahal: pemesanan ganda</h3>
 <p>Cara paling umum menulis pemesanan adalah bertanya dulu, lalu menulis:</p>
 <pre><code><span class="c">-- Transaksi A dan B berjalan bersamaan, untuk kursi yang sama</span>
 SELECT count(*) FROM reservasi
@@ -764,7 +668,7 @@ tiket untuk kursi yang sama. Dalam taksonomi Atul Adya, ini <em>write skew</em>.
 anomalinya, tetapi juga tidak menyadarinya: pengujian dengan satu pengguna selalu lulus, dan kesalahan baru
 muncul saat ramai, tepat pada malam pemutaran perdana.</p>
 
-<h3>Adya dalam lima menit</h3>
+<h3 id="!taksonomi-adya">Adya dalam lima menit</h3>
 <p>Standar SQL ANSI mendefinisikan tingkat isolasi lewat tiga "fenomena": <em>dirty read</em>,
 <em>non-repeatable read</em>, dan <em>phantom</em>. Rumusannya berbahasa penguncian dan tidak pas untuk basis
 data multiversi seperti PostgreSQL. Tesis doktoral Atul Adya di MIT (1999), dan makalah ICDE 2000
@@ -866,15 +770,15 @@ G-single pada satu baris, dengan ketergantungan tulis menggantikan ketergantunga
   </tbody>
 </table>
 </div>
-<p>G-single dan G2 dibedakan oleh jumlah anti-ketergantungannya, dan keduanya mudah tertukar. <em>Write
+<p id="!g2-predikat">G-single dan G2 dibedakan oleh jumlah anti-ketergantungannya, dan keduanya mudah tertukar. <em>Write
 skew</em> versi buku teks, dua dokter jaga yang masing-masing melihat rekannya masih berjaga lalu sama-sama
-pulang, menutup siklusnya dengan <em>dua</em> sisi <code>rw</code>, jadi ia G2, bukan G-single. Contoh
-"cek dulu, lalu simpan" di atas pun, bila dibaca ketat, adalah G2, karena klaim baru adalah baris baru yang
+pulang, menutup siklusnya dengan <em>dua</em> sisi <code>rw</code> atas baris jadwal tertentu (G2-item). Contoh
+<a href="#!pemesanan-ganda">"cek dulu, lalu simpan"</a> pun, bila dibaca ketat, adalah G2, karena klaim baru adalah baris baru yang
 ditemukan lewat predikat (kursi ini, waktu yang beririsan, status hidup), bukan versi baru dari baris yang
 sudah ada. Catatan desain proyek ini memasukkannya ke G2-item karena menyangkut satu kursi yang sudah
-diketahui. Apa pun labelnya, obatnya sama (bagian 4).</p>
+diketahui. Klaim atas kursi itu dilindungi oleh <a href="#!constraint-eksklusi">constraint eksklusi</a>.</p>
 
-<h3>Di mana empat tingkat isolasi PostgreSQL berada</h3>
+<h3 id="!isolasi-postgresql">Di mana empat tingkat isolasi PostgreSQL berada</h3>
 <div class="table-wrap">
 <table>
   <caption>Tingkat isolasi PostgreSQL 18 terhadap anomali Adya</caption>
@@ -887,24 +791,18 @@ diketahui. Apa pun labelnya, obatnya sama (bagian 4).</p>
   </tbody>
 </table>
 </div>
-<p class="trans">* <em>Lost update</em> di <code>READ COMMITTED</code> butuh pembacaan dan penulisan di dua
-pernyataan terpisah. Satu <code>UPDATE … WHERE</code> yang harus menunggu kunci baris akan mengevaluasi
-ulang <code>WHERE</code>-nya terhadap baris yang baru di-commit, jadi ia tidak bisa menimpa perubahan yang
-tidak dilihatnya.</p>
-<p>Movie-ticket memakai tingkat isolasi bawaan koneksinya, <code>READ COMMITTED</code> pada konfigurasi
-standar PostgreSQL. Pencegahan anomali pada penahanan kursi dan pelunasan bertumpu pada constraint,
-kunci baris, dan transisi status bersyarat.</p>
+<p class="trans">* Untuk <em>lost update</em> di <code>READ COMMITTED</code>, lihat
+<a href="#!update-bersyarat">kapan PostgreSQL memeriksa ulang kondisi UPDATE</a>.</p>
 
 <h3>Satu balapan yang bukan anomali Adya</h3>
 <p>Dalam contoh minimal, penahanan membaca status pertunjukan masih dijual. Staf hanya mengubah
 status menjadi batal, lalu klaim kursi di-commit sesudahnya. Riwayat itu punya satu anti-ketergantungan
 tanpa sisi kembali. Urutan serial "tahan, lalu batalkan" menjelaskan hasilnya, sehingga
 <code>SERIALIZABLE</code> pun mengizinkannya.</p>
-<p>Di movie-ticket, penahanan dan pembatalan sama-sama mengunci baris pertunjukan dengan
-<code>SELECT … FOR UPDATE</code> sebelum memproses kursi. Jika pembatalan menang lebih dulu, penahanan
-membaca status batal dan berhenti. Jika penahanan menang, pembatalan menunggu lalu melepas kursi yang
-masih ditahan dan membatalkan kursi yang sudah dikonfirmasi dalam transaksi yang sama.</p>
-<p>Halaman pendamping mencatat hasil percobaan terhadap versi yang berjalan saat itu. Skrip dan cara
+<p>Jika pembatalan menang, penahanan membaca status batal dan berhenti. Jika penahanan menang,
+pembatalan menunggu, lalu melepas kursi yang masih ditahan dan membatalkan kursi yang sudah dikonfirmasi
+dalam transaksi yang sama. Urutan ini dijamin oleh <a href="#!kunci-baris">kunci pada baris pertunjukan</a>.</p>
+<p id="!uji-aplikasi">Halaman pendamping mencatat hasil percobaan terhadap versi yang berjalan saat itu. Skrip dan cara
 mengulang percobaan melalui endpoint web movie-ticket pada deployment Anda sendiri ada di halaman <a
 href="/adya-anomaly-probe.html">Adya's Isolation Anomalies, Tried Against a Live Cinema Booking App</a>
 (bahasa Inggris).</p>
@@ -912,9 +810,8 @@ href="/adya-anomaly-probe.html">Adya's Isolation Anomalies, Tried Against a Live
 
 <section id="pencegahan">
 <h2>4. Mencegahnya di PostgreSQL 18</h2>
-<p><code>READ COMMITTED</code> menutup G0 sampai G1c dengan sendirinya. Empat sisanya, ditambah balapan
-yang bukan anomali Adya, ditangani di movie-ticket dengan empat teknik yang berjalan di tingkat
-isolasi bawaan. Teknik kelima membahas pilihan untuk aturan agregat lain.</p>
+<p>Movie-ticket memakai <a href="#!isolasi-postgresql">tingkat isolasi bawaan PostgreSQL, READ COMMITTED</a>.
+Empat teknik pertama melindungi pemesanan. Teknik kelima membahas pilihan untuk aturan agregat lain.</p>
 <div class="table-wrap">
 <table>
   <caption>Anomali, teknik yang menutupnya, dan wujudnya di aplikasi bioskop ini</caption>
@@ -924,21 +821,21 @@ isolasi bawaan. Teknik kelima membahas pilihan untuk aturan agregat lain.</p>
         <td>Pemesanan blok yang gagal di satu kursi menarik seluruh bloknya</td></tr>
     <tr><td>G1a, G1b, G1c</td><td>Bawaan: MVCC, dan pemeriksaan constraint yang menunggu klaim yang belum di-commit</td>
         <td>Notifikasi ketersediaan baru dikirim setelah commit</td></tr>
-    <tr><td>G-cursor</td><td>Teknik 3: transisi status sebagai satu <code>UPDATE</code> bersyarat</td>
+    <tr><td>G-cursor</td><td><a href="#!update-bersyarat">Teknik 3 · UPDATE bersyarat</a></td>
         <td>Konfirmasi, pembatalan, dan pemindaian tiket di pintu</td></tr>
-    <tr><td>G-single</td><td>Teknik 4: satu pernyataan untuk satu bacaan, atau teknik 2 untuk yang dibaca</td>
+    <tr><td>G-single</td><td><a href="#!satu-snapshot">Teknik 4 · Satu snapshot</a> atau <a href="#!kunci-baris">teknik 2 · Kunci baris</a></td>
         <td>Peta kursi dibaca dalam satu kueri</td></tr>
-    <tr><td>G2-item</td><td>Teknik 1: constraint</td>
+    <tr><td>G2-item</td><td><a href="#!constraint-eksklusi">Teknik 1 · Constraint</a></td>
         <td>Constraint eksklusi <code>reservation_no_overlap</code></td></tr>
-    <tr><td>G2</td><td>Teknik 2, kunci baris induk sebelum menghitung</td>
-        <td>Baris pelanggan dikunci sebelum menghitung batas bawaan 10 kursi per hari untuk pemesanan mandiri</td></tr>
-    <tr><td>Bukan Adya</td><td>Teknik 2: kunci baris yang statusnya menentukan izin</td>
-        <td>Baris pertunjukan dikunci sebagai pernyataan pertama setiap penahanan</td></tr>
+    <tr><td>G2</td><td><a href="#!kunci-baris">Teknik 2 · Kunci baris induk</a></td>
+        <td>Batas harian pelanggan untuk pemesanan mandiri</td></tr>
+    <tr><td>Bukan Adya</td><td><a href="#!kunci-baris">Teknik 2 · Kunci baris induk</a></td>
+        <td>Penahanan kursi saat staf membatalkan pertunjukan</td></tr>
   </tbody>
 </table>
 </div>
 
-<h3>Teknik 1: constraint, biarkan basis data yang menolak</h3>
+<h3 id="!constraint-eksklusi">Teknik 1: constraint, biarkan basis data yang menolak</h3>
 <pre><code>CREATE EXTENSION IF NOT EXISTS btree_gist;  <span class="c">-- agar kolom skalar (kursi) bisa masuk indeks GiST</span>
 
 CREATE TABLE reservasi (
@@ -979,14 +876,14 @@ dipelajari:</p>
   <code>admitted</code>, barisnya jatuh di luar predikat <code>WHERE (status IN ('held',
   'confirmed'))</code> dan kursi yang sedang diduduki pemegangnya terlepas lagi. Simpan kedatangan di kolom
   terpisah, <code>admitted_at</code>.</li>
-  <li><strong>Batas waktu tahanan tidak bisa ditaruh di predikat.</strong> Predikat constraint harus
+  <li id="!kedaluwarsa"><strong>Batas waktu tahanan tidak bisa ditaruh di predikat.</strong> Predikat constraint harus
   <em>immutable</em>, sedangkan <code>now()</code> tidak. Karena itu predikatnya memakai <code>status</code>,
   dan tahanan basi dikedaluwarsakan oleh penyapu terjadwal, di platform ini setiap 30 detik. Sampai penyapu
   lewat, tahanan basi tetap memblokir kursinya karena ia masih memenuhi predikat. Akibatnya untuk pilihan
   hosting dibahas di <a href="/on-premise-vs-cloud.html#turun-ke-nol">halaman titik impas</a>.</li>
-  <li><strong>Rentang setengah terbuka <code>[mulai, selesai)</code></strong> membuat pemesanan berurutan,
+  <li id="!batas-rentang"><strong>Rentang setengah terbuka <code>[mulai, selesai)</code></strong> membuat pemesanan berurutan,
   19.00–21.00 lalu 21.00–23.00, tidak dianggap tumpang tindih.</li>
-  <li><strong>Batasnya satu basis data.</strong> Tidak ada versi terdistribusi dari constraint ini. Bila
+  <li id="!batas-basis-data"><strong>Batasnya satu basis data.</strong> Tidak ada versi terdistribusi dari constraint ini. Bila
   sistem kedua, misalnya aplikasi loket lama, ikut menjual kursi yang sama, harus diputuskan sisi mana yang
   berwenang. Itu keputusan, bukan sekadar detail integrasi.</li>
 </ul>
@@ -995,7 +892,7 @@ kursi pesanannya, dan di belakangnya ada indeks unik parsial <code>… WHERE pay
 status = 'paid'</code>, sehingga satu pesanan tidak mungkin tercatat lunas tunai dua kali walaupun kuncinya
 suatu hari terlewat.</p>
 
-<h3>Teknik 2: kunci baris yang dipakai semua orang, lebih dulu</h3>
+<h3 id="!kunci-baris">Teknik 2: kunci baris yang dipakai semua orang, lebih dulu</h3>
 <p>Ketika keputusan bergantung pada baris lain yang tidak ikut ditulis, seperti status pertunjukan atau
 jumlah kursi untuk pertunjukan pada hari yang sama, kunci baris itu lebih dulu. Di movie-ticket,
 penahanan baru memakai kunci berikut sesuai aturan yang berlaku:</p>
@@ -1011,16 +908,14 @@ penahanan baru memakai kunci berikut sesuai aturan yang berlaku:</p>
   <li><strong><code>FOR UPDATE</code> pada baris pelanggan, sebelum menghitung.</strong> Jika batas harian
   aktif, kunci ini membuat penahanan pelanggan yang sama bergiliran saat menghitung kursi untuk pertunjukan
   pada tanggal yang sama di zona waktu cabang. Batas bawaan untuk pemesanan mandiri adalah 10 kursi.
-  Dalam uji tanpa kunci pelanggan, empat penahanan pada empat pertunjukan hari itu lolos, dengan total
-  12 kursi.</li>
+  Lihat <a href="#!uji-konkurensi">hasil uji saat kunci pelanggan dilepas</a>.</li>
 </ul>
-<p>Kunci yang diambil semua orang di awal bukanlah "pengecekan" yang dilarang teknik 1. Kunci menentukan
-urutan datangnya transaksi; constraint tetap yang menentukan siapa yang mendapat kursi. Yang dilarang adalah
-membaca ketersediaan untuk memutuskan. Satu aturan lagi menyusul dari kisah rantai hash di bawah: ambil
-semua kunci baris yang dibutuhkan sebelum penulisan pertama yang ikut mengambil kunci bersama, dan siapkan
-percobaan ulang untuk <em>deadlock</em> (<code>40P01</code>).</p>
+<p>Kunci menentukan urutan transaksi. <a href="#!constraint-eksklusi">Constraint eksklusi</a> menentukan
+siapa yang mendapat kursi. Ambil semua kunci baris yang dibutuhkan sebelum penulisan pertama yang ikut
+mengambil kunci bersama, dan siapkan percobaan ulang untuk <em>deadlock</em> (<code>40P01</code>).
+Alasannya terlihat pada <a href="#!rantai-audit">penulisan rantai audit</a>.</p>
 
-<h3>Teknik 3: transisi status sebagai satu <code>UPDATE</code> bersyarat</h3>
+<h3 id="!update-bersyarat">Teknik 3: transisi status sebagai satu <code>UPDATE</code> bersyarat</h3>
 <pre><code>UPDATE reservasi SET status = 'confirmed'
  WHERE id = $1 AND status = 'held';                   <span class="c">-- 0 baris: sudah diubah transaksi lain</span>
 
@@ -1037,25 +932,25 @@ Bila dua transaksi bertabrakan, yang kedua menunggu kunci baris yang pertama, la
 dilihatnya. Jangan memeriksa <code>admitted_at</code> lebih dulu dengan <code>SELECT</code>; syarat di
 dalam <code>UPDATE</code> itulah pemeriksaannya.</p>
 
-<h3>Teknik 4: satu pernyataan, satu snapshot</h3>
+<h3 id="!satu-snapshot">Teknik 4: satu pernyataan, satu snapshot</h3>
 <p><code>READ COMMITTED</code> mengambil snapshot baru untuk setiap pernyataan, jadi <em>read skew</em> hanya
 mungkin di antara beberapa pernyataan. Peta kursi aplikasi ini adalah satu kueri SQL, setiap kursi di-<em>left
 join</em> ke klaim hidupnya, sehingga sebuah commit terlihat utuh atau tidak sama sekali. Bila sebuah
-keputusan bergantung pada beberapa bacaan, kunci yang dibaca (teknik 2). Bila yang dibutuhkan hanya laporan
+keputusan bergantung pada beberapa bacaan, <a href="#!kunci-baris">kunci baris yang dibaca</a>. Bila yang dibutuhkan hanya laporan
 yang konsisten dari beberapa kueri, jalankan di <code>REPEATABLE READ</code>, yang memakai satu snapshot
 untuk seluruh transaksi. Read skew yang tidak memutuskan apa-apa boleh dibiarkan: halaman detail membaca pesanan dan kursinya lewat kueri terpisah. Bila pembayaran selesai di antara
 keduanya, status pesanan dan kursi bisa terlihat belum selaras sampai pemuatan berikutnya.</p>
 
-<h3>Teknik 5: <code>SERIALIZABLE</code> untuk agregat, dengan satu percobaan ulang</h3>
+<h3 id="!serializable-agregat">Teknik 5: <code>SERIALIZABLE</code> untuk agregat, dengan satu percobaan ulang</h3>
 <p>Bila aturan baru menghitung total atas banyak baris dan tidak ada satu baris pun yang dapat
-mewakilinya, <code>SERIALIZABLE</code> dapat melindungi transaksi itu. Penahanan kursi di movie-ticket
-memakai kunci baris untuk batas harian pelanggan.
+mewakilinya, <code>SERIALIZABLE</code> dapat melindungi transaksi itu. Untuk batas harian pelanggan,
+lihat <a href="#!kunci-baris">kunci pada baris pelanggan</a>.
 PostgreSQL mendeteksi struktur berbahaya di antara transaksi yang berjalan bersamaan dan membatalkan salah
 satunya dengan <code>40001</code>. Ulangi seluruh transaksi dengan batas percobaan yang ditetapkan,
-misalnya sekali. Bila percobaan terakhir tetap gagal, laporkan bahwa transaksi belum selesai. PostgreSQL
-18.6 memperbaiki satu celah deteksi konflik (lihat bawah).</p>
+misalnya sekali. Bila percobaan terakhir tetap gagal, laporkan bahwa transaksi belum selesai.
+Lihat <a href="#!migrasi-postgresql">perbaikan deteksi konflik di PostgreSQL 18.6</a>.</p>
 
-<h3>Anomali yang tidak disadari: rantai bukti yang bercabang</h3>
+<h3 id="!rantai-audit">Anomali yang tidak disadari: rantai bukti yang bercabang</h3>
 <p>Log audit platform ini adalah rantai hash per penyewa: setiap baris baru menyimpan hash yang dihitung dari
 hash baris sebelumnya, sehingga perubahan bisa terdeteksi saat rantai diperiksa. Sebelum perbaikan,
 trigger mencari baris terakhir penyewa dengan <code>SELECT row_hash … ORDER BY audit_id DESC LIMIT 1</code>, tanpa kunci. Di
@@ -1078,14 +973,14 @@ SELECT row_hash INTO prior_hash FROM audit_log
 <p>Penulis kedua menunggu sampai penulis pertama commit, lalu membaca barisnya. Alternatifnya, mencatat ID
 baris pendahulu di setiap baris, ditolak: cabangnya tetap ada, dan saudara yang kalah menjadi daun yang
 tidak ditautkan siapa pun, yang bisa dihapus tanpa jejak. Harganya, tulisan teraudit satu penyewa bergiliran
-dari baris audit pertamanya sampai commit, dan itulah asal aturan urutan kunci di teknik 2.</p>
+dari baris audit pertamanya sampai commit, dan itulah asal <a href="#!kunci-baris">aturan urutan kunci</a>.</p>
 <p>Skema publik menghitung hash rantai dari hash pendahulu dan hash isi baris. Bukti satu pesanan bisa
 menyertakan hash baris milik pelanggan lain tanpa membuka isinya. Pada profil produksi, tugas terjadwal
 meminta cap waktu RFC 3161 untuk ujung rantai tiap penyewa yang memiliki catatan baru, setiap jam.
 Layanan cap waktu menerima hash dan balasan bertanda tangannya disimpan di <code>audit_anchor</code>.
 <a href="https://github.com/dawud-tan/movie-ticket/blob/4692f84910232179118bb6eec3f5061fe549dfa5/src/main/java/com/protek/booking/service/AuditAnchorService.kt" rel="nofollow">Kode penambatan audit</a>.</p>
 
-<h3>Membuktikan: cabut pelindungnya, lihat anomalinya muncul</h3>
+<h3 id="!uji-konkurensi">Membuktikan: cabut pelindungnya, lihat anomalinya muncul</h3>
 <p>Uji konkurensi yang lulus belum membuktikan apa-apa. Jalankan setiap uji dua kali: sekali terhadap kode
 sebenarnya, sekali terhadap versi yang sengaja dilemahkan. Bila versi lemah tidak menghasilkan anomalinya,
 ujinya tidak menguji apa yang Anda kira. Karena tidak ada tingkat isolasi di bawah <code>READ
@@ -1102,10 +997,10 @@ supaya dua permintaan pasti jatuh di jendela balapannya alih-alih berharap kebet
 diuji terhadap PostgreSQL sungguhan. Movie-ticket memakai <code>postgres:18.7</code> untuk Quarkus
 Dev Services dalam pengembangan dan pengujian, serta untuk Docker Compose. Ketiga skenario di atas ada
 di <a href="https://github.com/dawud-tan/movie-ticket/tree/4692f84910232179118bb6eec3f5061fe549dfa5/src/test/java/com/protek/booking/concurrency" rel="nofollow">uji konkurensi repositori</a>.
-Pengujian terhadap aplikasi yang hidup menunjukkan perilaku pada jaringan dan konfigurasi yang diuji.</p>
+Untuk hasil melalui jaringan, lihat <a href="#!uji-aplikasi">percobaan pada deployment yang diuji</a>.</p>
 
 <h3 id="postgresql-18-6">Perbaikan di PostgreSQL 18.6 dan 18.7</h3>
-<p>PostgreSQL 18.7 dirilis 12 November 2026. Untuk basis data yang sudah ada, periksa
+<p id="!migrasi-postgresql">PostgreSQL 18.7 dirilis 12 November 2026. Untuk basis data yang sudah ada, periksa
 <a rel="nofollow" href="https://www.postgresql.org/docs/18/release-18-7.html#RELEASE-18-7-MIGRATION">catatan migrasi 18.7</a>
 untuk indeks yang perlu dibangun ulang. Bila memakai pencadangan inkremental, catatan itu
 menganjurkan membuat cadangan penuh baru setelah naik versi.</p>
@@ -1114,7 +1009,7 @@ langsung teknik di atas:</p>
 <ul>
   <li><strong>Deteksi konflik <code>SERIALIZABLE</code>.</strong> Sebuah konflik bisa terlewat saat
   memeriksa indeks btree yang awalnya kosong, sehingga transaksi yang saling bertentangan diizinkan commit.
-  Bila Anda mengandalkan teknik 5, versi minimalnya 18.6.</li>
+  Bila Anda mengandalkan <a href="#!serializable-agregat">teknik 5</a>, versi minimalnya 18.6.</li>
   <li><strong><em>Index-only scan</em> GiST.</strong> Tuple indeks bisa salah didekode dan rencana
   <em>index-only scan</em> mengeluarkan data rusak. Satu-satunya kelas operator inti yang terdampak adalah
   <code>range_ops</code> GiST, dan hanya bila kolom rentangnya bukan kolom pertama indeks. Itulah persis
@@ -1158,13 +1053,13 @@ Tipe untuk uang adalah <code>numeric(14,2)</code>, dan untuk lintang serta bujur
 <code>numeric(9,6)</code>. Hasil kueri katalog bergantung pada indeks yang ada di basis data Anda.</p>
 
 <h3 id="without-overlaps">PostgreSQL 18: <code>WITHOUT OVERLAPS</code></h3>
-<p>Sejak PostgreSQL 18, yang dirilis 25 September 2025, kunci primer dan constraint unik dapat ditulis dengan
+<p id="!kunci-temporal">Sejak PostgreSQL 18, yang dirilis 25 September 2025, kunci primer dan constraint unik dapat ditulis dengan
 <code>WITHOUT OVERLAPS</code> pada kolom terakhirnya, dan kunci asing dapat memakai <code>PERIOD</code>.
 Dokumentasinya menyebut constraint semacam itu ditegakkan sebagai exclusion constraint dengan indeks GiST:
 <code>UNIQUE (id, valid_at WITHOUT OVERLAPS)</code> berperilaku seperti <code>EXCLUDE USING GIST (id WITH =,
 valid_at WITH &amp;&amp;)</code>. Kolom rentangnya tidak boleh kosong, dan kolom skalar di sebelahnya
 membutuhkan <code>btree_gist</code>. Untuk data master yang tidak boleh tumpang tindih, seperti periode
-harga, tarif, atau masa jabatan, bentuk ini lebih ringkas:</p>
+harga, tarif, atau masa jabatan, bentuk standar ini lebih ringkas:</p>
 <pre><code>CREATE TABLE harga_produk (
   produk_id     bigint        NOT NULL,
   berlaku       daterange     NOT NULL,
@@ -1181,23 +1076,20 @@ WHERE</code> tetap alat yang tepat.</p>
 <p>Catatan desain platform bioskop ini merumuskannya begini: kursi bioskop untuk satu pertunjukan dan
 kamar hotel untuk satu rentang tanggal adalah masalah yang sama bila dinyatakan dengan tepat.
 <strong>Keduanya klaim eksklusif atas satu sumber daya, untuk satu periode, di mana dua klaim yang
-tumpang tindih tidak boleh sama-sama berlaku.</strong> Setiap domain yang cocok dengan kalimat itu bisa
-memakai pola yang sama: kolom sumber daya dengan <code>=</code> dan kolom rentang dengan
-<code>&amp;&amp;</code>. Skema platform ini sengaja dibuat generik untuk itu: tabel yang sama memetakan
-aula ke properti, kursi ke kamar, dan periode pertunjukan ke <code>[check-in, check-out)</code>.</p>
+tumpang tindih tidak boleh sama-sama berlaku.</strong> Dengan <a href="#!constraint-eksklusi">constraint
+yang sama</a>, tabel platform ini memetakan aula ke properti, kursi ke kamar, dan periode pertunjukan ke
+<code>[check-in, check-out)</code>.</p>
 
 <p><strong>Apa tindakan agen elektroniknya?</strong> Pada carter kapal, misalnya, kapten menetapkan tarif
-dan membuka kalender. Ketika pelanggan memilih perjalanan privat, sistem menerima uang muka dan
-menjanjikan kapal itu untuk jam yang dipilih. Tindakan otomatis atas nama pelaku usaha inilah yang
-relevan dengan UU ITE Pasal 1 angka 8 dan Pasal 21. Dalam transaksi yang tunduk pada hukum negara bagian
-AS yang mengadopsi UETA, lihat definisi agen di §2(6) dan pembentukan perjanjian di §14. Waktu terjadinya
-perjanjian bergantung pada alur penerimaan dan syarat transaksi. Contoh desain di bawah tidak mengandaikan
-basis data tertentu dipakai oleh penyedia yang dikutip. <a href="#agen-elektronik">Dasar hukum di bagian 1</a>.</p>
+dan membuka kalender. Saat <a href="#!carter-privat">sistem mengonfirmasi carter privat</a>, ia bertindak
+atas nama pelaku usaha. Di Indonesia, lihat <a href="#!hukum-indonesia">UU ITE Pasal 1 angka 8 dan Pasal 21</a>.
+Untuk transaksi yang tunduk pada hukum negara bagian AS yang mengadopsi UETA, lihat <a href="#!definisi-ueta">§2(6)</a>
+dan <a href="#!konfirmasi-pelanggan">§14</a>. Waktu terjadinya perjanjian bergantung pada alur penerimaan dan
+syarat transaksi. Contoh desain di bawah tidak mengandaikan basis data tertentu dipakai oleh penyedia yang dikutip.</p>
 
 <p><strong>Aturan yang sama di PostgreSQL dan Oracle.</strong> PostgreSQL 9.0 memperkenalkan constraint
-<code>EXCLUDE</code>. Tipe rentang bawaan seperti <code>tstzrange</code> dan <code>daterange</code>
-tersedia sejak 9.2. Untuk pemesanan aktif, <code>EXCLUDE USING gist (resource_id WITH =, period WITH &amp;&amp;)</code>
-dengan predikat status menolak dua pesanan untuk unit yang sama bila waktunya beririsan.
+<a href="#!constraint-eksklusi"><code>EXCLUDE</code></a>. Tipe rentang bawaan seperti <code>tstzrange</code>
+dan <code>daterange</code> tersedia sejak 9.2.
 Oracle AI Database 26ai RU 23.26.1 dapat menegakkan aturan yang sama dengan <code>CREATE ASSERTION</code>.
 Dokumentasi Oracle memakai pola ini untuk mencegah periode riwayat kerja seorang karyawan saling
 tumpang tindih. <a href="https://www.postgresql.org/docs/9.0/release-9-0.html" rel="nofollow">PostgreSQL 9.0</a> ·
@@ -1224,9 +1116,8 @@ CHECK (
   )
 );</code></pre>
 
-<p>Untuk unit yang sama, pukul 19.00–20.00 dan 20.00–21.00 boleh dipesan berurutan. Bila keduanya
-aktif, pesanan 19.30–20.30 akan berbenturan dengan pesanan 19.00–20.00. PostgreSQL menegakkan aturan
-melalui indeks GiST. Oracle memeriksa assertion pada tingkat isolasi <code>READ COMMITTED</code>.
+<p>Perbandingan ketat pada kedua kolom waktu memberi <a href="#!batas-rentang">batas setengah terbuka</a>
+yang sama dengan rentang PostgreSQL. Oracle memeriksa assertion pada tingkat isolasi <code>READ COMMITTED</code>.
 <a href="https://www.postgresql.org/docs/18/rangetypes.html#RANGETYPES-CONSTRAINT" rel="nofollow">Constraint rentang PostgreSQL</a> ·
 <a href="https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/create-assertion.html" rel="nofollow">Batasan assertion Oracle</a>.</p>
 
@@ -1294,15 +1185,13 @@ tetap tersimpan. Mengaktifkan kembali pesanan ketiga ditolak karena waktunya ber
   (3, 7, 'cancelled', '2026-12-05T19:30:00', '2026-12-05T20:30:00');
 
 UPDATE bookings SET status = 'held' WHERE booking_id = 3;  -- ditolak</code></pre>
-<p>Dalam istilah Adya, bila dua transaksi sama-sama membaca “belum ada pesanan yang beririsan”
-lalu masing-masing menyisipkan baris baru, siklusnya adalah G2 karena keduanya membaca predikat.
-Contoh G2-item melibatkan pembacaan item tertentu, seperti dua dokter yang masing-masing membaca
-baris jadwal rekannya. <a href="#anomali">Taksonomi Adya di bagian 3</a>.</p>
+<p>Untuk perbedaan antara membaca predikat ketersediaan (G2) dan membaca item tertentu (G2-item),
+lihat <a href="#!g2-predikat">contoh kursi dan dokter jaga</a>.</p>
 
 <p>Langsung ke 22 bidang tambahan dalam <a href="#tambahan-pola">tabel sumber daya</a> atau
 <a href="#tambahan-pasar">tabel pembeli dan bukti pasar</a>.</p>
 
-<div class="table-wrap">
+<div id="!tabel-domain" class="table-wrap">
 <table>
   <caption>Pola "sumber daya dan rentang" di berbagai domain</caption>
   <thead>
@@ -1312,8 +1201,7 @@ baris jadwal rekannya. <a href="#anomali">Taksonomi Adya di bagian 3</a>.</p>
   <tbody>
     <tr><td>Pemesanan tiket bioskop</td><td>kursi fisik pada satu studio di satu bioskop</td>
         <td><code>tstzrange</code> [mulai tayang, selesai tayang)</td>
-        <td>Pesanan dari loket dan aplikasi mengacu ke kursi yang sama. Selama statusnya
-        <code>held</code> atau <code>confirmed</code>, pesanan lain yang waktunya beririsan ditolak.
+        <td>Loket dan aplikasi menjual kursi yang sama dengan <a href="#!constraint-eksklusi">aturan untuk pesanan aktif</a>.
         Untuk jadwal yang sudah tetap, indeks unik parsial atas pasangan pertunjukan dan kursi juga cukup
         untuk mencegah penjualan ganda pada pertunjukan itu.</td></tr>
     <tr><td>Hotel, vila, homestay</td><td>kamar</td><td><code>daterange</code> [check-in, check-out)</td>
@@ -1321,15 +1209,15 @@ baris jadwal rekannya. <a href="#anomali">Taksonomi Adya di bagian 3</a>.</p>
     <tr><td>Ruang rapat, coworking, aula, gedung resepsi</td><td>ruangan, meja</td><td><code>tstzrange</code></td>
         <td>Waktu persiapan dan bersih-bersih ikut dimasukkan ke rentang yang disimpan.</td></tr>
     <tr><td>Lapangan futsal, badminton, padel</td><td>lapangan</td><td><code>tstzrange</code> per jam</td>
-        <td>Pemesanan beruntun 19.00–20.00 dan 20.00–21.00 sah bersama.</td></tr>
+        <td><a href="#!batas-rentang">Batas akhir terbuka</a> memungkinkan dua sesi berurutan.</td></tr>
     <tr><td>Klinik dan rumah sakit</td><td>dokter; ruang praktik; kamar operasi; tempat tidur; alat MRI</td>
         <td><code>tstzrange</code></td>
-        <td>Satu tabel janji temu boleh memuat dua constraint: dokter tidak ganda <em>dan</em> ruangan tidak ganda.</td></tr>
+        <td><a href="#!janji-temu">Contoh SQL untuk dokter dan ruangan</a>.</td></tr>
     <tr><td>Kereta dan bus antarkota</td><td>kursi pada satu perjalanan</td>
         <td><code>int4range</code> urutan stasiun [naik, turun)</td>
-        <td>Kursi yang sama bisa dijual untuk segmen yang tidak beririsan, misalnya stasiun 1–4 lalu 4–7.</td></tr>
+        <td><a href="#!kursi-kereta">Contoh SQL untuk penjualan per segmen</a>.</td></tr>
     <tr><td>Sewa mobil, motor, kamera, alat berat</td><td>unit (nomor polisi, nomor seri)</td><td><code>tstzrange</code></td>
-        <td>Cocok untuk unit yang dapat dibedakan, bukan "mobil kelas apa saja".</td></tr>
+        <td>Untuk pesanan "mobil kelas apa saja", lihat <a href="#!batas-pola">kapasitas yang dapat dipertukarkan</a>.</td></tr>
     <tr><td>Pelabuhan dan bandara</td><td>dermaga; gerbang</td><td><code>tstzrange</code></td>
         <td>Slot sandar kapal dan slot gerbang pesawat adalah klaim eksklusif berwaktu.</td></tr>
     <tr><td>Gudang dan logistik</td><td>pintu bongkar muat</td><td><code>tstzrange</code></td>
@@ -1343,8 +1231,7 @@ baris jadwal rekannya. <a href="#anomali">Taksonomi Adya di bagian 3</a>.</p>
         <td>Dua materi tidak boleh menempati slot yang sama.</td></tr>
     <tr><td>Data master bertanggal</td><td>produk; kode pajak; pasangan mata uang; jabatan</td>
         <td><code>daterange</code> masa berlaku</td>
-        <td>Tidak boleh ada dua harga atau dua tarif yang berlaku bersamaan untuk hal yang sama. Di
-        PostgreSQL 18, <code>WITHOUT OVERLAPS</code>.</td></tr>
+        <td><a href="#!kunci-temporal">Contoh periode harga dengan <code>WITHOUT OVERLAPS</code></a>.</td></tr>
     <tr><td>Asuransi dan perjanjian</td><td>aset; nomor polis atau perjanjian</td><td><code>daterange</code> masa pertanggungan</td>
         <td>Dua polis aktif atas aset yang sama tidak boleh tumpang tindih, bila produknya melarangnya.</td></tr>
     <tr><td>Jaringan dan spektrum</td><td>switch; antarmuka; wilayah</td>
@@ -1363,7 +1250,7 @@ baris jadwal rekannya. <a href="#anomali">Taksonomi Adya di bagian 3</a>.</p>
         <td><code>tstzrange</code> [jam duduk, meja siap kembali)</td>
         <td>Sistem menerima reservasi dan uang muka menurut aturan restoran. Jika dua meja digabung, catat satu
         klaim untuk setiap meja dalam transaksi yang sama. Jumlah tamu saja belum menetapkan meja.</td></tr>
-    <tr><td>Carter kapal pancing privat</td><td>kapal tertentu dan, bila dijanjikan, kapten tertentu</td>
+    <tr id="!carter-privat"><td>Carter kapal pancing privat</td><td>kapal tertentu dan, bila dijanjikan, kapten tertentu</td>
         <td><code>tstzrange</code> [mulai persiapan, kapal siap lagi)</td>
         <td>Pada pemesanan instan, sistem menerima uang muka dan mengonfirmasi satu kapal untuk satu rombongan.
         Penjualan kursi per pemancing pada perjalanan bersama memakai hitungan kapasitas.</td></tr>
@@ -1448,19 +1335,18 @@ baris jadwal rekannya. <a href="#anomali">Taksonomi Adya di bagian 3</a>.</p>
 </div>
 
 <h3 id="kelayakan-indonesia">Kelayakan usaha di Indonesia</h3>
-<p><strong>Untuk platform ini, uji berbayar pertama paling masuk akal di bioskop independen.</strong>
+<p><strong>Untuk platform ini, uji berbayar pertama paling masuk akal di <a href="#!pasar-bioskop">bioskop independen</a>.</strong>
 Alur memilih kursi, menahan pesanan dan menjual di loket sudah tersedia untuk didemonstrasikan.
-Di luar bioskop, pengelola gedung acara yang menerima uang muka dan pesanan langsung menjadi calon
-berikutnya. Satu tanggal yang dijanjikan kepada dua penyewa menimbulkan kerugian yang bisa
-ditelusuri sampai ke transaksi. Keduanya memerlukan pengelola yang berwenang menyatukan kalender
+Calon berikutnya adalah <a href="#!pasar-gedung">pengelola gedung acara</a>, karena kerugian dari satu
+tanggal yang dijanjikan kepada dua penyewa bisa ditelusuri sampai ke transaksi. Keduanya memerlukan pengelola yang berwenang menyatukan kalender
 penjualan.</p>
 <p>Penilaian per 4 Desember 2026 ini mengambil sudut pandang tim kecil yang menjual perangkat
 lunak kepada pengelola di Indonesia. Urutan prioritas mempertimbangkan siapa yang memegang
 anggaran, kerugian akibat benturan, pilihan yang sudah tersedia, dan biaya beralih. Tautan
 menunjukkan tarif yang ditawarkan, pemakaian oleh pengelola, atau biaya yang dipungut dari transaksi.
-Untuk bidang tambahan, bukti lokal yang paling jelas ada pada SeaBarber di Bandung dan carter privat di
-Denpasar. Pada carter, komisi juga membiayai jasa mempertemukan kapten dengan pemancing. Pada salon,
-langganan mencakup kasir dan perhitungan komisi kapster. Nilai untuk fitur pencegahan benturan saja dan
+Untuk bidang tambahan, lihat pengalaman <a href="#tambahan-pasar">SeaBarber di Bandung</a> dan
+<a href="#!pasar-carter">carter privat di Denpasar</a>. Pada carter, komisi juga membiayai jasa mempertemukan
+kapten dengan pemancing. Pada salon, langganan mencakup kasir dan perhitungan komisi kapster. Nilai untuk fitur pencegahan benturan saja dan
 kesediaan pengelola Indonesia membayar pemasok baru masih perlu diuji langsung. Harga luar negeri
 merupakan pembanding dari pasar asalnya.</p>
 
@@ -1471,7 +1357,7 @@ merupakan pembanding dari pasar asalnya.</p>
     <tr><th scope="col">Bidang dan pembanding di pasar</th><th scope="col">Siapa yang mungkin membayar dan untuk apa?</th></tr>
   </thead>
   <tbody>
-    <tr><td><strong>Tiket bioskop.</strong> Rect Media mencatat pemasangan CinemAssist di Pekalongan dan Purwokerto dalam studi kasus 2011.
+    <tr id="!pasar-bioskop"><td><strong>Tiket bioskop.</strong> Rect Media mencatat pemasangan CinemAssist di Pekalongan dan Purwokerto dalam studi kasus 2011.
       Di sisi penonton, m.tix melayani jaringan XXI dan TIX ID menjual tiket lintas jaringan.
       <a href="https://rectmedia.com/project/cinemassist/" rel="nofollow">Studi kasus CinemAssist</a> · <a href="https://www.cinema21.co.id/id/products-services/digital-products/tix-id" rel="nofollow">Penjelasan Cinema XXI</a>.</td>
       <td><strong>Uji pertama.</strong> Tawarkan satu bioskop independen biaya per lokasi atau per tiket untuk menggabungkan loket dan pesanan daring.
@@ -1480,7 +1366,7 @@ merupakan pembanding dari pasar asalnya.</p>
       <a href="https://www.littlehotelier.com/id/perangkat-lunak-manajemen-hotel/" rel="nofollow">Fitur Little Hotelier</a>.</td>
       <td><strong>Peluang terbatas pada penjualan langsung.</strong> Pengelola beberapa vila yang disewakan utuh bisa membayar per properti untuk satu kalender tamu.
       Untuk hotel yang menjual tipe kamar melalui banyak agen, biaya menghubungkan dan menyelaraskan stok tiap kanal ikut menentukan margin.</td></tr>
-    <tr><td><strong>Ruang rapat, coworking, aula, gedung resepsi.</strong> XWORK mempertemukan penyewa dan pemilik ruang. Ketentuannya membahas pesanan ganda saat pemilik terlambat memperbarui ketersediaan.
+    <tr id="!pasar-gedung"><td><strong>Ruang rapat, coworking, aula, gedung resepsi.</strong> XWORK mempertemukan penyewa dan pemilik ruang. Ketentuannya membahas pesanan ganda saat pemilik terlambat memperbarui ketersediaan.
       <a href="https://www.xwork.co/id/term-of-use" rel="nofollow">Ketentuan XWORK</a>.</td>
       <td><strong>Uji berikutnya.</strong> Tawarkan langganan kepada pengelola gedung yang menerima pesanan lewat WhatsApp dan di lokasi.
       Satukan uang muka, tanggal acara, serta waktu dekorasi dan pembongkaran. Periksa berapa pengembalian uang yang pernah terjadi dan apakah kalender bersama yang murah sudah mencukupi.</td></tr>
@@ -1552,7 +1438,7 @@ merupakan pembanding dari pasar asalnya.</p>
       <a href="https://www.tablecheck.com/en/join/solutions/operations/" rel="nofollow">Penetapan meja otomatis</a>.</td>
       <td>Restoran dengan layanan makan terjadwal bisa menjamin meja dan mengurangi kerugian saat tamu tidak
       datang. Uang muka tamu dan biaya sistem adalah dua angka berbeda.</td></tr>
-    <tr><td><strong>Carter kapal pancing privat.</strong> Bali Fishing Trips di Denpasar memiliki ulasan
+    <tr id="!pasar-carter"><td><strong>Carter kapal pancing privat.</strong> Bali Fishing Trips di Denpasar memiliki ulasan
     terverifikasi untuk carter privat setengah hari dengan konfirmasi instan. FishingBooker menjelaskan bahwa
     komisi dipotong dari harga perjalanan yang terlaksana.
       <a href="https://fishingbooker.com/reviews/view/1186222" rel="nofollow">Perjalanan privat di Denpasar</a> ·
@@ -1699,7 +1585,7 @@ Bagi penyedia, pendapatan dari lokasi itu harus menutup biaya pembayaran yang di
 server, serta biaya pemasangan yang dibagi sepanjang masa langganan. Keputusan memperluas layanan
 baru beralasan bila kedua hitungan itu masuk dan pengelola bersedia memperpanjang dengan harga tersebut.</p>
 
-<h3>Contoh: kursi kereta per segmen</h3>
+<h3 id="!kursi-kereta">Contoh: kursi kereta per segmen</h3>
 <pre><code>CREATE TABLE klaim_kursi (
   perjalanan_id bigint    NOT NULL,
   kursi         text      NOT NULL,
@@ -1711,7 +1597,7 @@ baru beralasan bila kedua hitungan itu masuk dan pengelola bersedia memperpanjan
 <span class="c">-- [1,4) dan [4,7) sah bersama: penumpang pertama turun di stasiun ke-4, yang kedua naik di sana.</span>
 <span class="c">-- [1,4) dan [3,6) ditolak dengan 23P01.</span></code></pre>
 
-<h3>Contoh: satu janji temu, dua larangan</h3>
+<h3 id="!janji-temu">Contoh: satu janji temu, dua larangan</h3>
 <pre><code>CREATE TABLE janji_temu (
   dokter_id  bigint    NOT NULL,
   ruang_id   bigint    NOT NULL,
@@ -1721,23 +1607,20 @@ baru beralasan bila kedua hitungan itu masuk dan pengelola bersedia memperpanjan
   EXCLUDE USING gist (ruang_id  WITH =, waktu WITH &amp;&amp;) WHERE (status &lt;&gt; 'batal')
 );</code></pre>
 
-<h3>Kapan pola ini bukan alat yang tepat</h3>
+<h3 id="!batas-pola">Kapan pola ini bukan alat yang tepat</h3>
 <ul>
   <li><strong>Kapasitas yang dapat dipertukarkan.</strong> Constraint ini melindungi klaim atas unit
   <em>tertentu</em>. Tiket festival tanpa nomor kursi, "kamar deluxe mana saja", atau kuota 100 peserta
-  adalah masalah menghitung, bukan tumpang tindih. Hitunglah di dalam transaksi setelah mengunci baris yang
-  menjadi lingkup hitungan (teknik 2 di bagian 4), atau pakai <code>SERIALIZABLE</code> dengan satu kali
-  percobaan ulang untuk <code>40001</code> (teknik 5). Hotel umumnya menjual tipe kamar lebih dulu, yang
-  merupakan soal kapasitas, lalu menetapkan nomor kamar kemudian, yang merupakan soal eksklusi.</li>
-  <li><strong>Aturan yang bergantung pada waktu sekarang</strong>, seperti "tahanan berlaku 10 menit".
-  Predikat harus immutable, jadi simpan statusnya dan kedaluwarsakan dengan penyapu.</li>
+  adalah masalah menghitung. Gunakan <a href="#!kunci-baris">kunci pada baris induk</a> atau
+  <a href="#!serializable-agregat"><code>SERIALIZABLE</code> untuk agregat</a>. Hotel umumnya menjual tipe
+  kamar lebih dulu, lalu menetapkan nomor kamar ketika klaimnya menjadi eksklusif.</li>
+  <li>Untuk aturan yang bergantung pada waktu sekarang, lihat <a href="#!kedaluwarsa">status dan penyapu tahanan</a>.</li>
   <li><strong>Bentuk geometri yang presisi.</strong> Di PostGIS, <code>&amp;&amp;</code> pada
   <code>geometry</code> hanya membandingkan kotak pembatas (<em>bounding box</em>). Dua bidang yang tidak
   bersentuhan pun bisa ditolak bila kotaknya beririsan, jadi larangan tumpang tindih yang presisi butuh cara
   lain.</li>
-  <li><strong>Kepemilikan yang tersebar di beberapa basis data atau layanan.</strong> Constraint hanya
-  berlaku di dalam satu basis data. Data yang dipecah (<em>sharding</em>), atau sistem kedua yang ikut
-  menjual unit yang sama, menghapus jaminan ini.</li>
+  <li>Pada sistem dengan <em>sharding</em> atau beberapa layanan yang menjual unit yang sama, lihat
+  <a href="#!batas-basis-data">batas jaminan satu basis data</a>.</li>
   <li><strong>Basis data yang tidak memilikinya.</strong> Sebelum memilih basis data, termasuk layanan
   PostgreSQL terkelola, periksa apakah ia sendiri bisa menegakkan aturan "tidak boleh tumpang tindih" dan
   mengizinkan ekstensi <code>btree_gist</code>. Bila tidak, jaminan itu harus dibangun ulang di aplikasi,
@@ -1745,86 +1628,85 @@ baru beralasan bila kedua hitungan itu masuk dan pengelola bersedia memperpanjan
 </ul>
 </section>
 
-<aside class="box" id="onprem-vs-serverless">
-<p><strong>Server on-premise atau cloud?</strong> Pertanyaan ini bukan lagi bagian halaman ini. Sistem pemesanan
-punya tenggat yang jatuh tempo saat tidak ada permintaan (tahanan kursi 10 menit, penyapu tiap 30 detik), jadi
-ia tidak benar-benar bisa turun ke nol di serverless. Biaya per bulan, biaya 3 dan 5 tahun, dan titik impasnya
-per volume tiket ada di <a href="/on-premise-vs-cloud.html">halaman titik impas</a>, dengan alasan tenggat itu
-di <a href="/on-premise-vs-cloud.html#turun-ke-nol">bagian "turun ke nol"</a>.</p>
-</aside>
-
-<section id="faq" class="faq">
+<section id="faq" class="faq" itemscope itemtype="https://schema.org/FAQPage" itemid="https://dawud-tan.github.io/#faq">
 <h2>6. Pertanyaan yang sering diajukan</h2>
 
-<h3>Apakah agen elektronik dalam UETA 1999 berarti agen AI?</h3>
-<p>Tidak. Komentar resmi UETA menyebut agen elektronik sebagai mesin yang terbatas pada fungsi alat dan
-bekerja di dalam batasan pemrogramannya. Agen yang bertindak otonom, bukan sekadar otomatis, baru
-diantisipasi sebagai kemungkinan di masa depan, dan penafsirannya diserahkan kepada pengadilan.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Apakah agen elektronik dalam UETA 1999 berarti agen AI?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Tidak. Lihat <a href="#!mesin-ueta">pembedaan antara mesin otomatis dan agen otonom dalam komentar UETA</a>.</span>
+  </p>
+</div>
 
-<h3>Apakah server web yang menerima pesanan termasuk agen elektronik?</h3>
-<p>Ya. Contoh dari perancang UETA sendiri adalah Bookseller.com, yang menerima dan mengonfirmasi pesanan
-lewat mesinnya. Aplikasi yang menahan kursi, menerima pembayaran, dan menerbitkan tiket tanpa ditinjau
-manusia adalah agen elektronik milik penjualnya, termasuk basis data di dalamnya, walaupun keputusan
-menerima atau menolak klaim kursi diambil oleh constraint di PostgreSQL.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Apakah server web yang menerima pesanan termasuk agen elektronik?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Ya. Lihat <a href="#!toko-daring">contoh Bookseller.com dan padanannya pada server tiket</a>.</span>
+  </p>
+</div>
 
-<h3>Di Indonesia, siapa yang menanggung akibat hukum transaksi lewat agen elektronik?</h3>
-<p>Menurut UU ITE Pasal 21 ayat (2) huruf c, penyelenggara Agen Elektronik. Kerugian karena agen gagal
-beroperasi akibat tindakan pihak ketiga juga ditanggung penyelenggara (ayat 3), kerugian karena kelalaian
-pengguna jasa ditanggung pengguna (ayat 4), dan tanggung jawab penyelenggara tidak berlaku bila dapat
-dibuktikan keadaan memaksa, kesalahan, atau kelalaian pengguna (ayat 5).</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Di Indonesia, siapa yang menanggung akibat hukum transaksi lewat agen elektronik?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text"><a href="#!tanggung-jawab">UU ITE Pasal 21</a> menetapkan tanggung jawab penyelenggara dan merinci pengecualiannya.</span>
+  </p>
+</div>
 
-<h3>Fitur apa yang wajib disediakan penyelenggara agen elektronik?</h3>
-<p>PP 71/2019 Pasal 37 ayat (3) menyebut fasilitas untuk melakukan koreksi, membatalkan perintah, memberikan
-konfirmasi atau rekonfirmasi, memilih meneruskan atau berhenti, melihat informasi tawaran, mengecek status
-berhasil atau gagalnya transaksi, dan membaca perjanjian sebelum bertransaksi, sesuai karakteristik agennya.
-Ayat (1) mewajibkan informasi seperti identitas penyelenggara, syarat perjanjian, jaminan privasi, dan nomor
-telepon pengaduan. Pelanggarannya dikenai sanksi administratif menurut Pasal 100.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Fitur apa yang wajib disediakan penyelenggara agen elektronik?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Lihat <a href="#!kewajiban-penyelenggara">kewajiban informasi penyelenggara</a> dan <a href="#!fitur-wajib">tujuh fasilitas di layar pemesanan</a>.</span>
+  </p>
+</div>
 
-<h3>Bolehkah agen AI langsung memesan atas nama pelanggan?</h3>
-<p>Sebaiknya tidak. UETA Pasal 10 ayat 2 membolehkan individu menghindari akibat kesalahannya bila agen
-elektronik pihak lain tidak memberi kesempatan untuk mencegah atau mengoreksinya, dan PP 71/2019 mewajibkan
-fitur koreksi dan konfirmasi. Biarkan agen mengusulkan, misalnya lewat peta kursi yang pilihannya sudah
-tercentang, dan biarkan pelanggan sendiri yang menekan tombol tahan dan bayar.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Bolehkah agen AI langsung memesan atas nama pelanggan?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Dalam alur ini, <a href="#!konfirmasi-pelanggan">pelanggan meninjau usulan agen dan mengonfirmasi pesanannya sendiri</a>.</span>
+  </p>
+</div>
 
-<h3>Apa itu anomali Adya?</h3>
-<p>Taksonomi anomali isolasi dari tesis Atul Adya di MIT (1999) dan makalah ICDE 2000 yang ia tulis bersama
-Barbara Liskov dan Patrick O'Neil. Setiap anomali didefinisikan sebagai siklus tertentu pada graf
-ketergantungan antartransaksi yang sudah di-commit, atau sebagai pembacaan data yang seharusnya tidak
-terlihat: G0 (siklus tulis), G1a, G1b, dan G1c (bacaan kotor), G-cursor (lost update), G-single (read skew),
-G2-item (write skew), dan G2 (phantom). Karena tidak bergantung pada penguncian, definisi itu cocok untuk
-basis data multiversi seperti PostgreSQL.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Apa itu anomali Adya?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text"><a href="#!taksonomi-adya">Taksonomi Adya</a> menjelaskan anomali isolasi melalui riwayat transaksi dan graf ketergantungannya.</span>
+  </p>
+</div>
 
-<h3>Mengapa tidak cukup mengecek apakah kursi masih kosong, lalu menyimpan?</h3>
-<p>Karena dua transaksi bersamaan sama-sama melihat kursi kosong dan sama-sama menyimpan.
-<code>READ COMMITTED</code> dan <code>REPEATABLE READ</code> membiarkannya; ini <em>write skew</em>.
-Constraint eksklusi menolak klaim kedua saat ditulis, pada tingkat isolasi apa pun, dengan SQLSTATE
-<code>23P01</code>.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Mengapa tidak cukup mengecek apakah kursi masih kosong, lalu menyimpan?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Lihat <a href="#!pemesanan-ganda">dua transaksi yang sama-sama melihat F7 kosong</a> dan <a href="#!constraint-eksklusi">constraint yang menolak klaim kedua</a>.</span>
+  </p>
+</div>
 
-<h3>Tingkat isolasi PostgreSQL mana yang mencegah anomali apa?</h3>
-<p><code>READ COMMITTED</code>, bawaan PostgreSQL, mencegah G0, G1a, G1b, dan G1c. <code>REPEATABLE
-READ</code>, yang di PostgreSQL berupa <em>snapshot isolation</em>, menambahkan lost update dan read skew.
-Hanya <code>SERIALIZABLE</code> yang juga mencegah write skew dan phantom, dengan membatalkan salah satu
-transaksi lewat SQLSTATE <code>40001</code>. <code>READ UNCOMMITTED</code> diterima tetapi berperilaku seperti
-<code>READ COMMITTED</code>.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Tingkat isolasi PostgreSQL mana yang mencegah anomali apa?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text"><a href="#!isolasi-postgresql">Tabel empat tingkat isolasi</a> memperlihatkan anomali yang dicegah dan yang masih bisa terjadi.</span>
+  </p>
+</div>
 
-<h3>Apa yang perlu diperhatikan saat naik ke PostgreSQL 18.7?</h3>
-<p>Movie-ticket memakai PostgreSQL 18.7 untuk pengembangan dan pengujian. Versi ini mencakup perbaikan
-<code>SERIALIZABLE</code>, GiST, dan <code>btree_gist</code> dari 18.6. Untuk basis data yang sudah ada,
-periksa catatan migrasi 18.7 untuk indeks yang perlu dibangun ulang, serta catatan 18.6 jika naik dari
-versi sebelum 18.6.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Apa yang perlu diperhatikan saat naik ke PostgreSQL 18.7?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Lihat <a href="#!migrasi-postgresql">catatan migrasi 18.7 dan daftar indeks yang perlu diperiksa jika naik dari versi sebelum 18.6</a>.</span>
+  </p>
+</div>
 
-<h3>Apa bedanya WITHOUT OVERLAPS di PostgreSQL 18 dengan EXCLUDE?</h3>
-<p><code>WITHOUT OVERLAPS</code> adalah bentuk standar untuk kunci primer dan constraint unik atas rentang,
-dan ditegakkan sebagai exclusion constraint GiST. Cocok untuk data master seperti periode harga. Constraint
-unik tidak bisa diberi klausa <code>WHERE</code>, jadi untuk pemesanan yang hanya melarang tumpang tindih di
-antara baris yang masih aktif, <code>EXCLUDE</code> dengan <code>WHERE</code> tetap dibutuhkan.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Apa bedanya WITHOUT OVERLAPS di PostgreSQL 18 dengan EXCLUDE?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Lihat <a href="#!kunci-temporal">contoh kunci untuk periode harga dan alasan pesanan aktif memerlukan EXCLUDE dengan WHERE</a>.</span>
+  </p>
+</div>
 
-<h3>Domain apa saja selain bioskop yang cocok memakai constraint eksklusi?</h3>
-<p>Semua yang berbentuk klaim eksklusif atas satu sumber daya untuk satu periode: hotel, ruang rapat,
-lapangan olahraga, jadwal dokter dan kamar operasi, kursi kereta per segmen, sewa kendaraan dan alat,
-dermaga, shift karyawan, periode harga dan tarif, polis asuransi, serta rentang VLAN atau frekuensi. Untuk
-kapasitas yang dapat dipertukarkan, seperti tiket tanpa nomor kursi, gunakan penghitungan dengan penguncian
-baris.</p>
+<div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+  <h3 itemprop="name">Domain apa saja selain bioskop yang cocok memakai constraint eksklusi?</h3>
+  <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <span itemprop="text">Lihat <a href="#!tabel-domain">tabel sumber daya dan rentang</a>, serta <a href="#!batas-pola">batas penerapannya pada kapasitas bersama</a>.</span>
+  </p>
+</div>
 </section>
 
 <section id="sumber">
@@ -1858,19 +1740,11 @@ baris.</p>
   href="https://www.postgresql.org/docs/18/release-18.html">catatan rilis PostgreSQL 18</a>, dan <a
   rel="nofollow" href="https://www.postgresql.org/docs/18/release-18-6.html">catatan rilis PostgreSQL 18.6</a> dan <a
   rel="nofollow" href="https://www.postgresql.org/docs/18/release-18-7.html">catatan rilis PostgreSQL 18.7</a>.</li>
-  <li>Loop agen, dokumentasi resmi: <a rel="nofollow" href="https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html">Quarkus LangChain4j</a>, <a rel="nofollow" href="https://docs.koog.ai/llm-providers/">Koog</a>,
-  <a rel="nofollow" href="https://docs.langchain.com/oss/python/langgraph/overview">LangGraph</a>,
-  <a rel="nofollow" href="https://adk.dev/agents/models/">Google ADK</a>, <a rel="nofollow" href="https://code.claude.com/docs/en/agent-sdk/overview">Claude Agent SDK</a> dan
-  <a rel="nofollow" href="https://code.claude.com/docs/en/llm-gateway">Claude Code: Other LLM gateways</a>, <a rel="nofollow" href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a>,
-  <a rel="nofollow" href="https://openai.github.io/openai-agents-python/models/">OpenAI Agents SDK</a>, serta Amazon Bedrock AgentCore
-  (<a rel="nofollow" href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html">gambaran umum</a> dan <a rel="nofollow" href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness.html">Harness</a>).</li>
-  <li>Model dan platform: Amazon Bedrock <a rel="nofollow" href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html">model support by AWS Region</a>
-  dan <a rel="nofollow" href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-api-compatibility.html">API compatibility</a>, Amazon Nova
-  <a rel="nofollow" href="https://docs.aws.amazon.com/nova/latest/userguide/agents-use-nova.html">sebagai model dasar agen</a>, Anthropic
-  <a rel="nofollow" href="https://platform.claude.com/docs/en/api/openai-sdk">OpenAI SDK compatibility</a>, <a rel="nofollow" href="https://github.com/jython/jython">README Jython</a> (status Python 2.7
-  dan Jython 3), serta halaman model, data residency, dan penyedia dalam negeri yang ditautkan di bagian 2.
-  Data region per 15 Oktober 2026, data tabel loop per 13 Oktober 2026.</li>
-  <li>Struktur matriks token-mixing model yang disebut, diperiksa 26 November 2026:
+  <li>Dokumentasi resmi tiap kerangka dan protokolnya ada di <a href="#!memilih-loop">perbandingan loop agen</a>.
+  Untuk model dan lokasi pemrosesan, lihat <a href="#!lokasi-inferensi">jalur inferensi di Indonesia</a>,
+  <a rel="nofollow" href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-api-compatibility.html">kompatibilitas API Bedrock</a>,
+  dan <a rel="nofollow" href="https://docs.aws.amazon.com/nova/latest/userguide/agents-use-nova.html">Amazon Nova sebagai model dasar agen</a>.</li>
+  <li>Sumber untuk <a href="#!label-matriks">label struktur matriks token-mixing</a>:
   kartu model <a rel="nofollow" href="https://www.llama.com/docs/model-cards-and-prompt-formats/llama3_1/">Llama 3.1</a> dan
   <a rel="nofollow" href="https://huggingface.co/Sahabat-AI/Llama-Sahabat-AI-v2-70B-IT">Sahabat-AI</a>,
   <a rel="nofollow" href="https://arxiv.org/abs/2505.09388">laporan Qwen3</a>,
@@ -1896,10 +1770,8 @@ baris.</p>
   <a rel="nofollow" href="https://huggingface.co/google/gemma-4-E4B">kartu model Gemma 4 E4B</a> dan
   <a rel="nofollow" href="https://arxiv.org/abs/2607.02770">laporan Gemma 4</a>, serta
   <a rel="nofollow" href="https://www.amazon.science/publications/the-amazon-nova-family-of-models-technical-report-and-model-card">kartu model Amazon Nova</a>.</li>
-  <li>Kode sumber publik (Apache-2.0), petunjuk menjalankan aplikasi, dan tautan ke dokumen desain
-  tersedia di <a href="https://github.com/dawud-tan/movie-ticket/blob/4692f84910232179118bb6eec3f5061fe549dfa5/README.md" rel="nofollow">README movie-ticket</a>.
-  Halaman <a href="/adya-anomaly-probe.html">Adya's Isolation Anomalies</a> memuat hasil percobaan pada
-  deployment yang diuji saat itu serta cara mengulanginya pada deployment sendiri.</li>
+  <li>Untuk kode sumber, petunjuk menjalankan aplikasi, dan dokumen desain, lihat <a href="#!kode-sumber">README movie-ticket</a>.
+  Skrip dan hasil pengujian melalui endpoint web ada di <a href="#!uji-aplikasi">halaman pendamping tentang anomali Adya</a>.</li>
 </ul>
 <p class="note">Harga, ketersediaan layanan, region, dan angka tolok ukur berubah dari waktu ke waktu.
 Periksa sumber resminya sebelum mengambil keputusan.</p>
@@ -1909,7 +1781,7 @@ Periksa sumber resminya sebelum mengambil keputusan.</p>
 <footer>
   <p>Ditulis oleh Claude Opus 5.5 · Diterbitkan oleh Dawud Tan ·
   <time datetime="2026-10-11T06:54:00+07:00">11 Oktober 2026</time>, diperbarui
-  <time datetime="2026-12-05T19:30:20+07:00">5 Desember 2026</time></p>
+  <time datetime="2026-12-05T20:05:22+07:00">5 Desember 2026</time></p>
 </footer>
 </body>
 </html>
